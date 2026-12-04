@@ -6,4 +6,5 @@ dist/
 npm-debug.log*
 public/data/nfl-data.json
 public/data/college-data.json
+public/data/nfl-weekly/
 .venv/

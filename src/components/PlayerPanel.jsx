@@ -1,8 +1,77 @@
-import { useEffect } from 'react';
+import { useEffect, useId, useState } from 'react';
 import { teamFor } from '../lib/teams';
 import usePageScrollLock from '../hooks/usePageScrollLock';
+import WeeklySnapCalendar from './WeeklySnapCalendar';
 
-export default function PlayerPanel({ player, history, onClose }) {
+function DraftDetails({ profile }) {
+  const draft = profile?.draft;
+  return (
+    <section className="player-draft" aria-labelledby="player-draft-title">
+      <h3 id="player-draft-title">NFL draft</h3>
+      {draft ? (
+        <>
+          <p className="player-draft-result">{draft.year} · Round {draft.round}{draft.pick ? ` · Pick ${draft.pick}` : ''}</p>
+          <dl>
+            <div><dt>{draft.from ? 'Drafted from' : 'College'}</dt><dd>{draft.from ?? profile.college ?? 'Unavailable'}</dd></div>
+            {draft.team && <div><dt>Drafted by</dt><dd>{draft.team}</dd></div>}
+          </dl>
+        </>
+      ) : (
+        <>
+          <p className="player-draft-result">{profile?.undrafted ? 'Undrafted' : 'Draft details unavailable'}</p>
+          {profile?.college && <dl><div><dt>College</dt><dd>{profile.college}</dd></div></dl>}
+        </>
+      )}
+    </section>
+  );
+}
+
+function SeasonHistory({ rows, weeklySeasons, initialUnit }) {
+  const [openRow, setOpenRow] = useState(null);
+  const calendarId = useId();
+
+  return (
+    <div className="history-list">
+      {rows.map((row) => {
+        const team = teamFor(row.team);
+        const open = openRow === row.id;
+        return (
+          <div key={row.id}>
+            <button
+              className="history-row"
+              type="button"
+              title="View weekly snap percentages"
+              aria-expanded={open}
+              aria-controls={open ? calendarId : undefined}
+              onClick={() => setOpenRow(open ? null : row.id)}
+            >
+              <span className="history-season">{row.season}</span>
+              <span className="history-team" style={{ '--team-color': team.primary }}>{team.short}</span>
+              <span className="history-position">{row.position}</span>
+              <span className="history-totals">
+                <span><small>OFF</small><strong>{row.offense.toLocaleString()}</strong></span>
+                <span><small>DEF</small><strong>{row.defense.toLocaleString()}</strong></span>
+                <span><small>ST</small><strong>{row.specialTeams.toLocaleString()}</strong></span>
+              </span>
+              <span className="history-chevron" aria-hidden="true" />
+            </button>
+            {open && (
+              <WeeklySnapCalendar
+                id={calendarId}
+                season={row.season}
+                playerKey={row.playerKey}
+                available={weeklySeasons.includes(row.season)}
+                initialUnit={initialUnit}
+              />
+            )}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+export default function PlayerPanel({ player, history, draftProfile, weeklySeasons = [], initialUnit, onClose }) {
   usePageScrollLock(Boolean(player));
 
   useEffect(() => {
@@ -25,33 +94,20 @@ export default function PlayerPanel({ player, history, onClose }) {
           <span className="panel-position">{player.position}</span>
           <div>
             <h2 id="player-panel-title">{player.playerName}</h2>
-            <p>{sortedHistory.length} team-season record{sortedHistory.length === 1 ? '' : 's'}</p>
+            <p>{sortedHistory.length ? `${sortedHistory.length} team-season record${sortedHistory.length === 1 ? '' : 's'}` : 'Snap history unavailable'}</p>
           </div>
         </div>
 
-        <div className="panel-stats">
-          <div><strong>{player.offense.toLocaleString()}</strong><span>Offense</span></div>
-          <div><strong>{player.defense.toLocaleString()}</strong><span>Defense</span></div>
-          <div><strong>{player.specialTeams.toLocaleString()}</strong><span>Special teams</span></div>
-        </div>
+        <DraftDetails profile={draftProfile} />
+        {!player.snapTotalsUnavailable && (
+          <div className="panel-stats">
+            <div><strong>{player.offense.toLocaleString()}</strong><span>Offense</span></div>
+            <div><strong>{player.defense.toLocaleString()}</strong><span>Defense</span></div>
+            <div><strong>{player.specialTeams.toLocaleString()}</strong><span>Special teams</span></div>
+          </div>
+        )}
 
-        <div className="history-list">
-          {sortedHistory.map((row) => {
-            const team = teamFor(row.team);
-            return (
-              <article className="history-row" key={row.id}>
-                <span className="history-season">{row.season}</span>
-                <span className="history-team" style={{ '--team-color': team.primary }}>{team.short}</span>
-                <span className="history-position">{row.position}</span>
-                <dl>
-                  <div><dt>OFF</dt><dd>{row.offense.toLocaleString()}</dd></div>
-                  <div><dt>DEF</dt><dd>{row.defense.toLocaleString()}</dd></div>
-                  <div><dt>ST</dt><dd>{row.specialTeams.toLocaleString()}</dd></div>
-                </dl>
-              </article>
-            );
-          })}
-        </div>
+        {sortedHistory.length > 0 && <SeasonHistory rows={sortedHistory} weeklySeasons={weeklySeasons} initialUnit={initialUnit} />}
       </aside>
     </div>
   );

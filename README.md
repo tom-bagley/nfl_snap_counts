@@ -10,6 +10,8 @@ Snap Atlas is a static React website for exploring NFL snap counts and visual de
 - Saved NFL and college team selections, including all eight multiview slots, across browser reloads
 - Offense, defense, and special-teams workload views
 - Historical player panels
+- NFL draft school or program, round, pick, and drafting team in player panels
+- Expandable NFL season rows with weekly offense, defense, and special-teams snap percentages
 - An NFL/College switch in the shared site header
 - All 138 FBS teams across ten conferences and both independents
 - On3 high-school recruiting profiles with a gold star for On3 five-star recruits
@@ -50,13 +52,20 @@ Collect one NFL season of snap counts, the current NFL depth charts, and regener
 npm run collect:data -- 2025
 ```
 
-The snap-count collector downloads nflverse's game-level Pro Football Reference release, keeps regular-season games, aggregates them into player-team season totals, and preserves the stable PFR player ID. The depth-chart collector downloads the current all-team page from Ourlads and updates `depthChartSeason` automatically.
+The snap-count collector downloads nflverse's game-level Pro Football Reference release, keeps regular-season games, preserves the published weekly snap percentages, and aggregates the snaps into player-team season totals using the stable PFR player ID. The depth-chart collector downloads the current all-team page from Ourlads and updates `depthChartSeason` automatically.
 
 The collectors can also run independently:
 
 ```bash
 npm run collect:snap-counts -- 2025
 npm run collect:depth-charts
+```
+
+Refresh NFL draft profiles from nflverse and regenerate the NFL browser data:
+
+```bash
+npm run collect:draft-profiles
+npm run prepare:nfl-data
 ```
 
 For an in-progress NFL season, explicitly allow partial team coverage:
@@ -66,6 +75,15 @@ node scripts/collect-snap-counts.mjs 2026 --allow-partial
 ```
 
 Partial collection still requires both teams for every game and at least 40 player records per team. The default completed-season checks continue to require all 32 teams.
+
+Use the weekly-only flag to refresh a calendar while keeping the existing season totals:
+
+```bash
+node scripts/collect-snap-counts.mjs 2026 --allow-partial --weekly-only
+npm run prepare:nfl-data
+```
+
+Weekly snapshots are served by season and loaded when a player’s season row is opened. The 2012 archive currently provides season totals only. Missing and invalid weekly readings appear as dashes.
 
 Collect the 2026 college dataset with:
 
@@ -129,6 +147,7 @@ The JSON is keyed by the Pro Football Reference-style team code. Each team conta
 
 ```text
 data/source/snap-counts/ One canonical NFL CSV per collected season
+data/source/weekly-snap-counts/ Published NFL game-level snap percentages by season
 data/source/college/     Canonical college JSON by season
 data/source/pff-big-board/ Canonical PFF draft ranks by draft year
 data/source/             Current NFL depth charts and source configuration
@@ -160,6 +179,7 @@ College depth-chart and recruiting sources also lack a shared player ID. The col
 ## Data sources and attribution
 
 - Snap counts: [nflverse](https://github.com/nflverse/nflverse-data), sourced from Pro Football Reference and published under CC BY 4.0.
+- NFL draft profiles: nflverse [draft picks](https://nflreadr.nflverse.com/reference/load_draft_picks.html) and [player records](https://nflreadr.nflverse.com/reference/load_players.html).
 - Depth charts: [Ourlads](https://www.ourlads.com/nfldepthcharts/depthcharts.aspx).
 - College depth charts: [Ourlads NCAA Football](https://secure.ourlads.com/ncaa-football-depth-charts/default.aspx).
 - College recruiting and transfer ratings: [On3](https://www.on3.com/rivals/rankings/industry-player/football/2026/) and the [On3 Transfer Portal](https://www.on3.com/transfer-portal/top/football/2026/).

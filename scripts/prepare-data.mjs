@@ -1,7 +1,8 @@
-import { mkdir, readFile, readdir, stat, writeFile } from 'node:fs/promises';
+import { copyFile, mkdir, readFile, readdir, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { normalizePlayerName } from '../src/lib/data.js';
+import { parseCsv } from './lib/csv.mjs';
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(scriptDir, '..');
@@ -9,44 +10,11 @@ const sourceDir = path.join(rootDir, 'data', 'source');
 const snapCountsDir = path.join(sourceDir, 'snap-counts');
 const outputDir = path.join(rootDir, 'public', 'data');
 const depthChartPath = path.join(sourceDir, 'depth-charts.json');
+const draftProfilePath = path.join(sourceDir, 'nfl-draft-profiles.json');
 const configPath = path.join(sourceDir, 'config.json');
 const appDataPath = path.join(outputDir, 'nfl-data.json');
-
-function parseCsv(text) {
-  const rows = [];
-  let row = [];
-  let value = '';
-  let quoted = false;
-
-  for (let index = 0; index < text.length; index += 1) {
-    const character = text[index];
-    const next = text[index + 1];
-    if (character === '"' && quoted && next === '"') {
-      value += '"';
-      index += 1;
-    } else if (character === '"') {
-      quoted = !quoted;
-    } else if (character === ',' && !quoted) {
-      row.push(value);
-      value = '';
-    } else if ((character === '\n' || character === '\r') && !quoted) {
-      if (character === '\r' && next === '\n') index += 1;
-      row.push(value);
-      if (row.some((cell) => cell.length > 0)) rows.push(row);
-      row = [];
-      value = '';
-    } else {
-      value += character;
-    }
-  }
-
-  if (value.length > 0 || row.length > 0) {
-    row.push(value);
-    rows.push(row);
-  }
-  if (quoted) throw new Error('A snap-count CSV contains an unterminated quoted value.');
-  return rows;
-}
+const weeklySourceDir = path.join(sourceDir, 'weekly-snap-counts');
+const weeklyOutputDir = path.join(outputDir, 'nfl-weekly');
 
 function numberValue(value, field, sourceLabel, rowNumber) {
   const parsed = Number.parseInt(value, 10);
@@ -57,7 +25,7 @@ function numberValue(value, field, sourceLabel, rowNumber) {
 }
 
 function buildSeasonRows(csvText, season, sourceLabel) {
-  const [headers, ...values] = parseCsv(csvText);
+  const [headers, ...values] = parseCsv(csvText, sourceLabel);
   const required = ['pos', 'player_id', 'player_name', 'team', 'offense', 'defense', 'special_teams'];
   const missing = required.filter((field) => !headers.includes(field));
   if (missing.length > 0) throw new Error(`${sourceLabel} is missing required columns: ${missing.join(', ')}`);
@@ -116,6 +84,83 @@ function validateDepthCharts(depthCharts) {
   }
 }
 
+async function readDraftProfiles() {
+  try {
+    return JSON.parse(await readFile(draftProfilePath, 'utf8'));
+  } catch (error) {
+    if (error.code === 'ENOENT') return null;
+    throw error;
+  }
+}
+
+async function prepareWeeklySnaps() {
+  let files;
+  try {
+    files = await readdir(weeklySourceDir);
+  } catch (error) {
+    if (error.code === 'ENOENT') return [];
+    throw error;
+  }
+  const snapshots = files.filter((name) => /^20\d{2}\.json$/.test(name)).sort();
+  if (!snapshots.length) return [];
+  await mkdir(weeklyOutputDir, { recursive: true });
+  return Promise.all(snapshots.map(async (name) => {
+    const source = path.join(weeklySourceDir, name);
+    const data = JSON.parse(await readFile(source, 'utf8'));
+    const year = Number.parseInt(name, 10);
+    if (data.season !== year || ![17, 18].includes(data.weeks)
+      || !Number.isInteger(data.throughWeek) || data.throughWeek < 1 || data.throughWeek > data.weeks
+      || !Array.isArray(data.games) || !data.games.length || !Object.keys(data.players ?? {}).length) {
+      throw new Error(`Invalid weekly snap file: ${name}.`);
+    }
+    await copyFile(source, path.join(weeklyOutputDir, name));
+    return year;
+  }));
+}
+
+function prepareDraftProfiles(source, snapPlayers, depthCharts, rosterSeason) {
+  if (!source) return {};
+  if (!Array.isArray(source.players) || !Number.isInteger(source.metadata?.latestDraftYear)) {
+    throw new Error('The NFL draft profile file is invalid.');
+  }
+  const relevantIds = new Set(snapPlayers);
+  const profiles = new Map();
+  const rosterIds = new Map();
+
+  for (const profile of source.players) {
+    const { id, name, rosterTeam, draft } = profile;
+    if (!id || !name || profiles.has(id) || (draft && (
+      !Number.isInteger(draft.year) || draft.year > source.metadata.latestDraftYear
+      || !Number.isInteger(draft.round) || draft.round < 1
+    ))) throw new Error(`Invalid NFL draft profile for ${name ?? id}.`);
+    profiles.set(id, profile);
+
+    if (rosterTeam && source.metadata.rosterSeason === rosterSeason) {
+      const key = `${rosterTeam}:${normalizePlayerName(name)}`;
+      if (rosterIds.has(key)) rosterIds.set(key, null);
+      else rosterIds.set(key, id);
+    }
+  }
+
+  for (const [team, chart] of Object.entries(depthCharts)) {
+    for (const players of [...Object.values(chart.offense), ...Object.values(chart.defense)]) {
+      for (const player of players) {
+        const id = rosterIds.get(`${team}:${normalizePlayerName(player.name)}`);
+        if (!id) continue;
+        player.playerId = id;
+        relevantIds.add(id);
+      }
+    }
+  }
+
+  return Object.fromEntries([...relevantIds].flatMap((id) => {
+    const profile = profiles.get(id);
+    if (!profile) return [];
+    const { college, draft, undrafted } = profile;
+    return college || draft || undrafted ? [[id, { college, draft, undrafted }]] : [];
+  }));
+}
+
 const seasonFileNames = (await readdir(snapCountsDir))
   .filter((fileName) => /^20\d{2}\.csv$/.test(fileName))
   .sort();
@@ -127,10 +172,11 @@ const seasonSources = await Promise.all(seasonFileNames.map(async (fileName) => 
   return { fileName, text, fileStat, season: Number.parseInt(path.basename(fileName, '.csv'), 10) };
 }));
 
-const [depthText, configText, depthStat] = await Promise.all([
+const [depthText, configText, depthStat, draftProfileSource] = await Promise.all([
   readFile(depthChartPath, 'utf8'),
   readFile(configPath, 'utf8'),
   stat(depthChartPath),
+  readDraftProfiles(),
 ]);
 
 const snapCounts = [];
@@ -152,6 +198,8 @@ const snapSeasons = [...new Set(snapCounts.map((row) => row.season))].sort((a, b
 const seasons = [...new Set([config.depthChartSeason, ...snapSeasons])].sort((a, b) => b - a);
 const teams = [...new Set(snapCounts.map((row) => row.team))].sort();
 const players = new Set(snapCounts.map((row) => row.playerId));
+const draftProfiles = prepareDraftProfiles(draftProfileSource, players, depthCharts, config.depthChartSeason);
+const weeklySnapSeasons = await prepareWeeklySnaps();
 const latestSeason = snapSeasons[0];
 const latestSnapMtime = new Date(Math.max(...seasonSources.map((source) => source.fileStat.mtimeMs)));
 
@@ -170,10 +218,17 @@ const output = {
     sourceRowCount,
     duplicatesCollapsed,
     depthChartTeamCount: Object.keys(depthCharts).length,
-    sources: { snapCounts: config.snapCountsSource, depthCharts: config.depthChartsSource },
+    draftProfileCount: Object.keys(draftProfiles).length,
+    weeklySnapSeasons,
+    sources: {
+      snapCounts: config.snapCountsSource,
+      depthCharts: config.depthChartsSource,
+      ...(draftProfileSource && { draft: draftProfileSource.metadata.source }),
+    },
   },
   snapCounts,
   depthCharts,
+  draftProfiles,
 };
 
 await mkdir(outputDir, { recursive: true });

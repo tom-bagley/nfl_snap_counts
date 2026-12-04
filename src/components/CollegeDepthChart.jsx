@@ -58,6 +58,19 @@ function CollegePlayerLine({ player, position, rosterPlayer, starter, onSelect }
   );
 }
 
+export function CollegeDepthPlayers({ players, position, playersById, onSelect }) {
+  return players.map((player, index) => (
+    <CollegePlayerLine
+      key={`${player.num}-${player.normalizedName}`}
+      player={player}
+      position={position}
+      rosterPlayer={playersById.get(player.playerId)}
+      starter={index === 0}
+      onSelect={onSelect}
+    />
+  ));
+}
+
 export default function CollegeDepthChart({ chart, unit, playersById, customLayout, onPositionMove, onSelectPlayer }) {
   const fieldRef = useRef(null);
   const dragRef = useRef(null);
@@ -148,16 +161,7 @@ export default function CollegeDepthChart({ chart, unit, playersById, customLayo
                 <small><span className="drag-glyph" aria-hidden="true">✥</span></small>
               </button>
               <div className="depth-stack">
-                {players.map((player, playerIndex) => (
-                  <CollegePlayerLine
-                    key={`${player.num}-${player.normalizedName}`}
-                    player={player}
-                    position={position}
-                    rosterPlayer={playersById.get(player.playerId)}
-                    starter={playerIndex === 0}
-                    onSelect={onSelectPlayer}
-                  />
-                ))}
+                <CollegeDepthPlayers players={players} position={position} playersById={playersById} onSelect={onSelectPlayer} />
               </div>
             </article>
           );

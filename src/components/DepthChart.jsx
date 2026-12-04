@@ -41,7 +41,16 @@ function PlayerLine({ player, position, snapRow, historyRow, season, teamCode, c
     defense: 0,
     specialTeams: 0,
   } : null;
-  const selectedRow = snapRow ?? historicalSelection;
+  const selectedRow = snapRow ?? historicalSelection ?? {
+    playerKey: player.playerId,
+    playerName: formatPlayerName(player.name),
+    position,
+    season,
+    team: teamCode,
+    snapTotalsUnavailable: true,
+  };
+  const matchedTeamRow = [snapRow, historyRow].find((row) => row?.teams.includes(teamCode));
+  const draftProfileKey = player.playerId ?? matchedTeamRow?.playerKey ?? null;
   const snapLabel = hasStats
     ? `${snapTotal(snapRow, category).toLocaleString()} snaps`
     : emptySeason ? '0 snaps' : 'Stats not matched';
@@ -49,12 +58,11 @@ function PlayerLine({ player, position, snapRow, historyRow, season, teamCode, c
     <button
       className={`depth-player ${starter ? 'is-starter' : ''}`}
       type="button"
-      onClick={() => selectedRow && onSelect(selectedRow)}
-      disabled={!selectedRow}
+      onClick={() => onSelect({ ...selectedRow, draftProfileKey, snapCategory: category })}
       title={hasStats
         ? `View ${formatPlayerName(player.name)} history`
         : historyRow ? `View ${formatPlayerName(player.name)} past seasons`
-          : emptySeason ? 'No NFL snap history found for this player' : 'No matching snap-count record'}
+          : `View ${formatPlayerName(player.name)} profile`}
     >
       <span className="jersey-number">{player.num || '—'}</span>
       <span className="depth-player-copy">
@@ -65,21 +73,19 @@ function PlayerLine({ player, position, snapRow, historyRow, season, teamCode, c
   );
 }
 
-export default function DepthChart({ chart, unit, rows, historyRows, season, teamCode, category, emptySeason, customLayout, onPositionMove, onSelectPlayer }) {
-  const fieldRef = useRef(null);
-  const dragRef = useRef(null);
-  const rowByName = useMemo(() => {
+export function useNflDepthRows(rows, historyRows) {
+  const current = useMemo(() => {
     const grouped = new Map();
     rows.forEach((row) => {
       const matches = grouped.get(row.normalizedName) ?? [];
       matches.push(row);
       grouped.set(row.normalizedName, matches);
     });
-    return grouped;
+    return { byName: grouped, byId: new Map(rows.map((row) => [row.playerKey, row])) };
   }, [rows]);
-  const historyRowByName = useMemo(() => {
+  const history = useMemo(() => {
     const byPlayer = new Map();
-    historyRows.forEach((row) => {
+    historyRows?.forEach((row) => {
       const playerNameKey = `${row.playerKey}|${row.normalizedName}`;
       const existing = byPlayer.get(playerNameKey);
       if (!existing) byPlayer.set(playerNameKey, { ...row, teams: [row.team] });
@@ -89,13 +95,36 @@ export default function DepthChart({ chart, unit, rows, historyRows, season, tea
       }
     });
     const grouped = new Map();
+    const byId = new Map();
     byPlayer.forEach((row) => {
       const matches = grouped.get(row.normalizedName) ?? [];
       matches.push(row);
       grouped.set(row.normalizedName, matches);
+      if (!byId.has(row.playerKey) || byId.get(row.playerKey).season < row.season) byId.set(row.playerKey, row);
     });
-    return grouped;
+    return { byName: grouped, byId };
   }, [historyRows]);
+  return { current, history };
+}
+
+export function NflDepthPlayers({ players, position, playerRows, teamCode, ...props }) {
+  return players.map((player, index) => (
+    <PlayerLine
+      key={`${player.num}-${player.name}`}
+      player={player}
+      position={position}
+      snapRow={player.playerId ? playerRows.current.byId.get(player.playerId) : matchByName(playerRows.current.byName, player.name, teamCode)}
+      historyRow={player.playerId ? playerRows.history.byId.get(player.playerId) : matchByName(playerRows.history.byName, player.name, teamCode)}
+      teamCode={teamCode}
+      starter={index === 0}
+      {...props}
+    />
+  ));
+}
+
+export default function DepthChart({ chart, unit, customLayout, onPositionMove, ...playerProps }) {
+  const fieldRef = useRef(null);
+  const dragRef = useRef(null);
   const positions = Object.entries(chart ?? {});
 
   const finishDrag = useCallback((event) => {
@@ -189,21 +218,7 @@ export default function DepthChart({ chart, unit, rows, historyRows, season, tea
                 <small><span className="drag-glyph" aria-hidden="true">✥</span>{players.length} deep</small>
               </button>
               <div className="depth-stack">
-                {players.map((player, playerIndex) => (
-                  <PlayerLine
-                    key={`${player.num}-${player.name}`}
-                    player={player}
-                    position={position}
-                    snapRow={matchByName(rowByName, player.name, teamCode)}
-                    historyRow={matchByName(historyRowByName, player.name, teamCode)}
-                    season={season}
-                    teamCode={teamCode}
-                    category={category}
-                    starter={playerIndex === 0}
-                    emptySeason={emptySeason}
-                    onSelect={onSelectPlayer}
-                  />
-                ))}
+                <NflDepthPlayers players={players} position={position} category={unit} {...playerProps} />
               </div>
             </article>
           );

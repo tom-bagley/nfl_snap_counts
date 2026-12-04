@@ -128,30 +128,24 @@ function parseOurladsIndex(html) {
   if (pageYear !== year) throw new Error(`Ourlads is publishing ${pageYear || 'an unknown season'}, not ${year}.`);
 
   const teams = [];
-  $('h3').each((_, heading) => {
+  $('h3.ncaa-dc-mm-div-title').each((_, heading) => {
     const sourceConference = cleanText($(heading).text());
     const conference = INCLUDED_CONFERENCES.get(sourceConference);
     if (!conference) return;
 
-    let pendingName = '';
-    let sibling = $(heading).next();
-    while (sibling.length && sibling[0].name !== 'h3') {
-      if (sibling.hasClass('nfl-dc-mm-team')) pendingName = cleanText(sibling.text());
-      if (sibling.hasClass('ncaa-dc-mm-team-links') && pendingName) {
-        const link = sibling.find('a[href*="depth-chart.aspx"]').first().attr('href');
-        if (link) {
-          const url = new URL(link, OURLADS_ROOT);
-          teams.push({
-            key: url.searchParams.get('s'),
-            name: pendingName,
-            conference,
-            depthChartUrl: url.href,
-          });
-        }
-        pendingName = '';
-      }
-      sibling = sibling.next();
-    }
+    $(heading).nextUntil('h3').find('.ncaa-tm-body').each((__, card) => {
+      const name = cleanText($(card).find('.ncaa-tm-school').text());
+      const link = $(card).find('a[href*="depth-chart.aspx"]').first().attr('href');
+      if (!name || !link) return;
+
+      const url = new URL(link, OURLADS_ROOT);
+      teams.push({
+        key: url.searchParams.get('s'),
+        name,
+        conference,
+        depthChartUrl: url.href,
+      });
+    });
   });
 
   validateCollegeCoverage(teams);

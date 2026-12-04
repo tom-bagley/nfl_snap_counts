@@ -1,10 +1,13 @@
-import { useEffect, useMemo, useState } from 'react';
-import CollegeDepthChart from './components/CollegeDepthChart';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import CollegeDepthChart, { CollegeDepthPlayers } from './components/CollegeDepthChart';
 import CollegeMultiview from './components/CollegeMultiview';
 import CollegePlayerList from './components/CollegePlayerList';
 import CollegePlayerPanel from './components/CollegePlayerPanel';
+import MatchupField from './components/MatchupField';
+import WeeklyGames from './components/WeeklyGames';
 import { loadCollegeData } from './lib/college';
 import { formatDate } from './lib/data';
+import useCompactFormation from './hooks/useCompactFormation';
 import useStoredState from './hooks/useStoredState';
 
 const LAYOUT_STORAGE_KEY = 'snap-atlas-college-position-layouts';
@@ -52,6 +55,7 @@ function playersOnChart(team, playersById) {
 }
 
 export default function CollegeApp({ onLeagueChange }) {
+  const compactFormation = useCompactFormation();
   const [data, setData] = useState(null);
   const [error, setError] = useState('');
   const [teamKey, setTeamKey] = useStoredState('snap-atlas-college-team-a', 'alabama', isTeamKey);
@@ -62,6 +66,7 @@ export default function CollegeApp({ onLeagueChange }) {
   const [multiviewTeamKeys, setMultiviewTeamKeys] = useStoredState('snap-atlas-college-multiview-teams', ['alabama', 'georgia', '', '', '', '', '', ''], isMultiviewSelection);
   const [selectedPlayer, setSelectedPlayer] = useState(null);
   const [savedLayouts, setSavedLayouts] = useState(loadSavedLayouts);
+  const matchupHeadingRef = useRef(null);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -139,20 +144,38 @@ export default function CollegeApp({ onLeagueChange }) {
       return next;
     });
   };
-  const resetPositions = (layoutKey) => {
+  const resetPositions = (...keys) => {
     setSavedLayouts((existing) => {
       const next = { ...existing };
-      delete next[layoutKey];
+      keys.forEach((key) => delete next[key]);
       localStorage.setItem(LAYOUT_STORAGE_KEY, JSON.stringify(next));
       return next;
     });
   };
+
+  const fieldSide = (sideTeam, side, roster, layoutKey) => ({
+    name: sideTeam.name,
+    color: sideTeam.primary,
+    chart: sideTeam.depthCharts[side],
+    layout: savedLayouts[layoutKey],
+    onPositionMove: (position, coordinates) => savePosition(layoutKey, position, coordinates),
+    renderPlayers: (position, players) => (
+      <CollegeDepthPlayers players={players} position={position} playersById={roster} onSelect={setSelectedPlayer} />
+    ),
+  });
 
   const teamOptions = (excludedKey) => groupedTeams.map(([conference, teams]) => (
     <optgroup label={conference} key={conference}>
       {teams.map((item) => <option value={item.key} disabled={item.key === excludedKey} key={item.key}>{item.name} {item.mascot}</option>)}
     </optgroup>
   ));
+  const chooseGame = ({ away, home }) => {
+    setTeamKey(away.key);
+    setOpponentKey(home.key);
+    setMatchupSwapped(false);
+    setSelectedPlayer(null);
+    setView('depth');
+  };
 
   return (
     <div className="app-shell college-shell matchup-shell" style={{ '--team-primary': offenseTeam.primary, '--team-secondary': offenseTeam.secondary }}>
@@ -188,6 +211,7 @@ export default function CollegeApp({ onLeagueChange }) {
           </>}
         </section>
 
+        <WeeklyGames league="college" teams={data.teams} onSelectGame={chooseGame} matchupHeadingRef={matchupHeadingRef} />
         <section className={`control-deck college-controls matchup-controls ${view === 'multiview' ? 'is-multiview' : ''}`} aria-label="College view controls">
           {view !== 'multiview' && <>
             <label><span>Team A</span><select value={team.key} onChange={(event) => { setTeamKey(event.target.value); setMatchupSwapped(false); setSelectedPlayer(null); }}>{teamOptions(opponent.key)}</select></label>
@@ -198,18 +222,35 @@ export default function CollegeApp({ onLeagueChange }) {
 
         {view === 'depth' ? (
           <section className="depth-section matchup-depth-section">
-            <div className="section-heading matchup-heading"><div><p className="eyebrow">Matchup view</p><h2>{offenseTeam.name} offense vs {defenseTeam.name} defense</h2></div><button className="matchup-main-swap" type="button" onClick={() => setMatchupSwapped((current) => !current)}><span aria-hidden="true">⇄</span> Switch sides</button></div>
-            <div className="matchup-unit" style={{ '--team-primary': offenseTeam.primary, '--team-secondary': offenseTeam.secondary }}>
-              <div className="matchup-unit-heading"><div><span>Offense</span><strong>{offenseTeam.name} {offenseTeam.mascot}</strong></div><button className="reset-layout" type="button" onClick={() => resetPositions(offenseLayoutKey)} disabled={!Object.keys(offenseLayout).length}>Reset positions</button></div>
-              <div className="chart-context"><span>{data.metadata.season} offense</span><span>{offenseChartPlayers.length} unique players mapped</span><span className="drag-instruction">Drag a position label to customize the formation</span></div>
-              <CollegeDepthChart chart={offenseTeam.depthCharts.offense} unit="offense" playersById={offensePlayersById} customLayout={offenseLayout} onPositionMove={(position, coordinates) => savePosition(offenseLayoutKey, position, coordinates)} onSelectPlayer={setSelectedPlayer} />
+            <div className="section-heading matchup-heading">
+              <h2 ref={matchupHeadingRef} tabIndex={-1}>Matchup formations</h2>
+              <button className="matchup-main-swap" type="button" onClick={() => {
+                setMatchupSwapped((current) => !current);
+                setSelectedPlayer(null);
+              }}><span aria-hidden="true">⇄</span> Switch sides</button>
             </div>
-            <div className="matchup-divider" aria-hidden="true"><span>{offenseTeam.abbreviation}</span><strong>OFFENSE / DEFENSE</strong><span>{defenseTeam.abbreviation}</span></div>
-            <div className="matchup-unit" style={{ '--team-primary': defenseTeam.primary, '--team-secondary': defenseTeam.secondary }}>
-              <div className="matchup-unit-heading"><div><span>Defense</span><strong>{defenseTeam.name} {defenseTeam.mascot}</strong></div><button className="reset-layout" type="button" onClick={() => resetPositions(defenseLayoutKey)} disabled={!Object.keys(defenseLayout).length}>Reset positions</button></div>
-              <div className="chart-context"><span>{data.metadata.season} defense</span><span>{defenseChartPlayers.length} unique players mapped</span><span className="drag-instruction">Drag a position label to customize the formation</span></div>
-              <CollegeDepthChart chart={defenseTeam.depthCharts.defense} unit="defense" playersById={defensePlayersById} customLayout={defenseLayout} onPositionMove={(position, coordinates) => savePosition(defenseLayoutKey, position, coordinates)} onSelectPlayer={setSelectedPlayer} />
-            </div>
+            <MatchupField
+              key={`${offenseTeam.key}:${defenseTeam.key}`}
+              offense={fieldSide(offenseTeam, 'offense', offensePlayersById, `${offenseLayoutKey}:compact`)}
+              defense={fieldSide(defenseTeam, 'defense', defensePlayersById, `${defenseLayoutKey}:compact`)}
+              onResetPositions={() => resetPositions(`${offenseLayoutKey}:compact`, `${defenseLayoutKey}:compact`)}
+            />
+            {!compactFormation && (
+              <details className="desktop-depth-details">
+                <summary>Detailed depth charts</summary>
+                <div className="matchup-unit" style={{ '--team-primary': offenseTeam.primary, '--team-secondary': offenseTeam.secondary }}>
+                  <div className="matchup-unit-heading"><div><span>Offense</span><strong>{offenseTeam.name} {offenseTeam.mascot}</strong></div><button className="reset-layout" type="button" onClick={() => resetPositions(offenseLayoutKey)} disabled={!Object.keys(offenseLayout).length}>Reset positions</button></div>
+                  <div className="chart-context"><span>{data.metadata.season} offense</span><span>{offenseChartPlayers.length} unique players mapped</span><span className="drag-instruction">Drag a position label to customize the formation</span></div>
+                  <CollegeDepthChart chart={offenseTeam.depthCharts.offense} unit="offense" playersById={offensePlayersById} customLayout={offenseLayout} onPositionMove={(position, coordinates) => savePosition(offenseLayoutKey, position, coordinates)} onSelectPlayer={setSelectedPlayer} />
+                </div>
+                <div className="matchup-divider" aria-hidden="true"><span>{offenseTeam.abbreviation}</span><strong>OFFENSE / DEFENSE</strong><span>{defenseTeam.abbreviation}</span></div>
+                <div className="matchup-unit" style={{ '--team-primary': defenseTeam.primary, '--team-secondary': defenseTeam.secondary }}>
+                  <div className="matchup-unit-heading"><div><span>Defense</span><strong>{defenseTeam.name} {defenseTeam.mascot}</strong></div><button className="reset-layout" type="button" onClick={() => resetPositions(defenseLayoutKey)} disabled={!Object.keys(defenseLayout).length}>Reset positions</button></div>
+                  <div className="chart-context"><span>{data.metadata.season} defense</span><span>{defenseChartPlayers.length} unique players mapped</span><span className="drag-instruction">Drag a position label to customize the formation</span></div>
+                  <CollegeDepthChart chart={defenseTeam.depthCharts.defense} unit="defense" playersById={defensePlayersById} customLayout={defenseLayout} onPositionMove={(position, coordinates) => savePosition(defenseLayoutKey, position, coordinates)} onSelectPlayer={setSelectedPlayer} />
+                </div>
+              </details>
+            )}
           </section>
         ) : view === 'list' ? <CollegePlayerList players={talentPlayers} teamName={talentTeamName} scope={talentScope} onScopeChange={setTalentScope} teamAName={team.name} teamBName={opponent.name} onSelectPlayer={setSelectedPlayer} />
           : <CollegeMultiview teams={data.teams} conferences={data.conferences} teamKeys={multiviewTeamKeys} onTeamChange={updateMultiviewTeam} onSelectPlayer={setSelectedPlayer} />}
