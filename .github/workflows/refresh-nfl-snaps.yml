@@ -1,0 +1,72 @@
+name: Refresh Snap Atlas NFL data
+
+on:
+  schedule:
+    - cron: '17 9 * * *'
+      timezone: America/Chicago
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/refresh-nfl-snaps.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snap-atlas-nfl-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Collect and validate NFL snap counts and depth charts
+        shell: bash
+        env:
+          TZ: America/Chicago
+        run: |
+          year=$(date +%Y)
+          month=$(date +%m)
+          season=$year
+          if (( 10#$month < 9 )); then season=$((year - 1)); fi
+          counts="data/source/snap-counts/$season.csv"
+          weekly="data/source/weekly-snap-counts/$season.json"
+          previous=$(mktemp)
+          if [[ -f "$weekly" ]]; then cp "$weekly" "$previous"; fi
+
+          node scripts/collect-snap-counts.mjs "$season" --allow-partial
+          node --input-type=module - "$previous" "$weekly" <<'NODE'
+          import { readFileSync } from 'node:fs';
+          const [oldFile, newFile] = process.argv.slice(2);
+          const oldText = readFileSync(oldFile, 'utf8');
+          const oldSnap = oldText ? JSON.parse(oldText) : { games: [], throughWeek: 0 };
+          const newSnap = JSON.parse(readFileSync(newFile, 'utf8'));
+          const gameKeys = new Set(newSnap.games.map(game => game.slice(0, 3).join('|')));
+          if (newSnap.throughWeek < oldSnap.throughWeek ||
+              oldSnap.games.some(game => !gameKeys.has(game.slice(0, 3).join('|')))) {
+            throw new Error('Upstream snapshot is missing previously published games; keeping the live data unchanged.');
+          }
+          NODE
+
+          npm ci
+          timeout 90s node scripts/refresh-depth-charts.mjs
+          git add -- "$counts" "$weekly" data/source/depth-charts.json data/source/config.json
+          if git diff --cached --quiet; then
+            echo 'No NFL snap counts or depth charts changed; nothing to publish.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          npm run build
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh Snap Atlas NFL data for $season"
+          git push origin HEAD:refs/heads/main
+          echo "Published updated $season NFL snap counts and depth charts to main for Render to deploy." >> "$GITHUB_STEP_SUMMARY"
