@@ -87,6 +87,7 @@ async function fetchText(url, label) {
       accept: 'text/html,application/xhtml+xml',
       'user-agent': 'Mozilla/5.0 (compatible; Snap-Atlas/2.0; college-data-collector)',
     },
+    signal: AbortSignal.timeout(30000),
   });
   if (!response.ok) throw new Error(`${label} failed with status ${response.status}.`);
   return response.text();
@@ -375,6 +376,76 @@ function matchPlayers(depthCharts, players) {
   return { slots, matched };
 }
 
+async function refreshDepthChartsOnly() {
+  const previous = JSON.parse(await readFile(outputPath, 'utf8'));
+  if (previous.metadata?.season !== year) throw new Error('The saved college snapshot has the wrong season.');
+  validateCollegeCoverage(previous.teams);
+  const sourceTeams = parseOurladsIndex(await fetchText(OURLADS_INDEX, 'Ourlads college index'));
+  const sourceByKey = new Map(sourceTeams.map((team) => [team.key, team]));
+  if (sourceByKey.size !== previous.teams.length ||
+      previous.teams.some((team) => !sourceByKey.has(team.key))) {
+    throw new Error('Ourlads team keys do not match the saved snapshot; run the full collector after reviewing the team changes.');
+  }
+
+  let changedTeams = 0;
+  let completed = 0;
+  const teams = await mapLimit(previous.teams, 3, async (team) => {
+    const sourceTeam = sourceByKey.get(team.key);
+    const html = await fetchText(sourceTeam.depthChartUrl, team.name + ' Ourlads depth chart');
+    const depthCharts = parseDepthChart(html, team.name);
+    const match = matchPlayers(depthCharts, team.players);
+    if (team.match?.slots && match.slots < team.match.slots * 0.6) {
+      throw new Error(team.name + ' depth chart lost over 40% of its slots.');
+    }
+    const same = JSON.stringify(depthCharts) === JSON.stringify(team.depthCharts);
+    if (!same) changedTeams += 1;
+    completed += 1;
+    if (completed % 25 === 0 || completed === sourceTeams.length) {
+      console.log('Collected ' + completed + '/' + sourceTeams.length + ' college depth charts.');
+    }
+    return same ? team : { ...team, depthCharts, match };
+  });
+  if (!changedTeams) {
+    console.log('All ' + teams.length + ' college depth charts are unchanged.');
+    return;
+  }
+
+  const depthSlotCount = teams.reduce((sum, team) => sum + team.match.slots, 0);
+  const matchedDepthSlots = teams.reduce((sum, team) => sum + team.match.matched, 0);
+  if (!depthSlotCount || matchedDepthSlots / depthSlotCount < 0.65) {
+    throw new Error('Too few refreshed depth-chart slots match the saved rosters.');
+  }
+  const transferPlayers = new Map();
+  for (const team of teams) {
+    const byId = new Map(team.players.map((player) => [player.id, player]));
+    for (const slot of Object.values(team.depthCharts).flatMap((unit) => Object.values(unit).flat())) {
+      const player = slot.isTransfer && byId.get(slot.playerId);
+      if (player) transferPlayers.set(player.id, player);
+    }
+  }
+  const output = {
+    ...previous,
+    metadata: {
+      ...previous.metadata,
+      generatedAt: new Date().toISOString(),
+      depthSlotCount,
+      matchedDepthSlots,
+      transferPlayerCount: transferPlayers.size,
+      verifiedTransferHistoryCount: [...transferPlayers.values()].filter(
+        (player) => !player.on3Unavailable && player.schoolHistoryVerified,
+      ).length,
+    },
+    teams,
+  };
+  const temporaryPath = outputPath + '.' + process.pid + '.tmp';
+  await writeFile(temporaryPath, JSON.stringify(output, null, 2) + '\n');
+  await rename(temporaryPath, outputPath);
+  console.log('Updated ' + changedTeams + ' of ' + teams.length + ' college depth charts; saved rosters and ratings unchanged.');
+}
+
+if (process.argv.includes('--depth-charts-only')) {
+  await refreshDepthChartsOnly();
+} else {
 const indexHtml = await fetchText(OURLADS_INDEX, 'Ourlads college index');
 const sourceTeams = parseOurladsIndex(indexHtml);
 const on3TeamResponse = await fetchJson(`${ON3_API}/filters/teams?sportKey=${FOOTBALL_SPORT_KEY}&year=${year}`, 'On3 team list');
@@ -564,3 +635,4 @@ console.log(
   `${matchedDepthSlots.toLocaleString()}/${depthSlotCount.toLocaleString()} matched depth slots, and ` +
   `${transferRatedCount.toLocaleString()} matched transfer ratings for ${year}.`,
 );
+}

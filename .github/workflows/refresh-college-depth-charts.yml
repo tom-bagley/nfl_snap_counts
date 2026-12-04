@@ -1,0 +1,55 @@
+name: Refresh college football depth charts
+
+on:
+  schedule:
+    - cron: '47 9 * * *'
+      timezone: America/Chicago
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/refresh-college-depth-charts.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snap-atlas-nfl-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Refresh depth charts and publish validated changes
+        shell: bash
+        run: |
+          shopt -s nullglob
+          files=(data/source/college/20[0-9][0-9].json)
+          if (( ${#files[@]} == 0 )); then
+            echo 'No existing college season found.' >&2
+            exit 1
+          fi
+          last=${files[-1]}
+          season=${last##*/}
+          season=${season%.json}
+          npm ci --no-audit --no-fund
+          node scripts/collect-college-data.mjs "$season" --depth-charts-only
+          git add -- "$last"
+          if git diff --cached --quiet; then
+            echo 'College depth charts unchanged; nothing to publish.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          npm run build
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh $season college football depth charts"
+          git push origin HEAD:refs/heads/main
+          echo "Published $season college depth-chart updates to main for Render to deploy." >> "$GITHUB_STEP_SUMMARY"
