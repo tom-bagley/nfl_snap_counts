@@ -409,10 +409,6 @@
           "name": "Thomas, Cameron"
         },
         {
-          "num": "47",
-          "name": "Snowden, Charles"
-        },
-        {
           "num": "22",
           "name": "Abdullah, Yasir"
         }
@@ -1849,6 +1845,10 @@
         {
           "num": "48",
           "name": "Ryan, Carsen"
+        },
+        {
+          "num": "80",
+          "name": "Mitchell-Paden, Zaire"
         }
       ],
       "QB": [
@@ -1927,22 +1927,18 @@
       ],
       "WLB": [
         {
-          "num": "49",
-          "name": "Schwesinger, Carson"
-        },
-        {
           "num": "42",
           "name": "Mascarenas-Arnold, Easton"
+        },
+        {
+          "num": "59",
+          "name": "Reid, Winston"
         }
       ],
       "MLB": [
         {
           "num": "5",
           "name": "WILLIAMS, QUINCY"
-        },
-        {
-          "num": "59",
-          "name": "Reid, Winston"
         },
         {
           "num": "17",
@@ -2015,10 +2011,6 @@
         {
           "num": "18",
           "name": "Mingo, Jonathan"
-        },
-        {
-          "num": "11",
-          "name": "VALDES-SCANTLING, MARQUEZ"
         }
       ],
       "RWR": [
@@ -2119,10 +2111,6 @@
         {
           "num": "33",
           "name": "Williams, Javonte"
-        },
-        {
-          "num": "31",
-          "name": "Miller, Kendre"
         }
       ],
       "FB": [
@@ -5185,10 +5173,6 @@
         {
           "num": "15",
           "name": "Turner, Dallas"
-        },
-        {
-          "num": "17",
-          "name": "VAN NOY, KYLE"
         }
       ],
       "WLB": [
@@ -5213,8 +5197,8 @@
       ],
       "ROLB": [
         {
-          "num": "43",
-          "name": "VAN GINKEL, ANDREW"
+          "num": "17",
+          "name": "VAN NOY, KYLE"
         },
         {
           "num": "32",
@@ -5571,10 +5555,6 @@
         {
           "num": "76",
           "name": "Edwards, David"
-        },
-        {
-          "num": "73",
-          "name": "Kilty, Easton"
         }
       ],
       "C": [
@@ -5641,12 +5621,12 @@
           "name": "Etienne Jr., Travis"
         },
         {
-          "num": "41",
-          "name": "KAMARA, ALVIN"
-        },
-        {
           "num": "30",
           "name": "Estimé, Audric"
+        },
+        {
+          "num": "41",
+          "name": "KAMARA, ALVIN"
         },
         {
           "num": "43",
@@ -5741,6 +5721,10 @@
         {
           "num": "29",
           "name": "Riley, Quincy"
+        },
+        {
+          "num": "",
+          "name": "Braswell, Christian"
         }
       ],
       "SS": [
@@ -6165,12 +6149,12 @@
     "defense": {
       "DE": [
         {
-          "num": "91",
-          "name": "Briggs, Jowon"
+          "num": "97",
+          "name": "PHILLIPS, HARRISON"
         },
         {
-          "num": "96",
-          "name": "Heflin, Jack"
+          "num": "91",
+          "name": "Briggs, Jowon"
         }
       ],
       "NT": [
@@ -6185,8 +6169,12 @@
       ],
       "DT": [
         {
-          "num": "97",
-          "name": "PHILLIPS, HARRISON"
+          "num": "93",
+          "name": "ONYEMATA, DAVID"
+        },
+        {
+          "num": "96",
+          "name": "Heflin, Jack"
         }
       ],
       "LOLB": [
@@ -6365,20 +6353,20 @@
           "name": "GOEDERT, DALLAS"
         },
         {
-          "num": "86",
-          "name": "ERTZ, ZACH"
-        },
-        {
-          "num": "87",
-          "name": "Stowers, Eli"
-        },
-        {
           "num": "83",
           "name": "MUNDT, JOHNNY"
         },
         {
           "num": "81",
           "name": "Calcaterra, Grant"
+        },
+        {
+          "num": "87",
+          "name": "Stowers, Eli"
+        },
+        {
+          "num": "86",
+          "name": "ERTZ, ZACH"
         }
       ],
       "QB": [
@@ -7525,16 +7513,16 @@
         {
           "num": "5",
           "name": "Melifonwu, Ifeatu"
-        },
-        {
-          "num": "36",
-          "name": "Roberts, JJ"
         }
       ],
       "RCB": [
         {
           "num": "25",
           "name": "Parrish, Jacob"
+        },
+        {
+          "num": "32",
+          "name": "Hayes, Josh"
         }
       ],
       "NB": [
