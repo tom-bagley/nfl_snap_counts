@@ -2261,10 +2261,6 @@
         {
           "num": "14",
           "name": "SUTTON, COURTLAND"
-        },
-        {
-          "num": "5",
-          "name": "Humphrey, Lil'Jordan"
         }
       ],
       "RWR": [
@@ -5169,6 +5165,10 @@
         {
           "num": "15",
           "name": "Turner, Dallas"
+        },
+        {
+          "num": "52",
+          "name": "WARD, JIHAD"
         }
       ],
       "WLB": [
@@ -5401,6 +5401,10 @@
         {
           "num": "99",
           "name": "JONES, DAQUAN"
+        },
+        {
+          "num": "95",
+          "name": "Gregory, Eric"
         }
       ],
       "RDE": [
@@ -5660,7 +5664,7 @@
       "LOLB": [
         {
           "num": "96",
-          "name": "Granderson, Carl"
+          "name": "GRANDERSON, CARL"
         },
         {
           "num": "94",
@@ -6421,6 +6425,10 @@
         {
           "num": "17",
           "name": "Ebiketie, Arnold"
+        },
+        {
+          "num": "43",
+          "name": "Reiger, Mason"
         }
       ],
       "WLB": [
@@ -6733,6 +6741,10 @@
         {
           "num": "3",
           "name": "Brisker, Jaquan"
+        },
+        {
+          "num": "49",
+          "name": "Castro, Sebastian"
         }
       ],
       "FS": [
