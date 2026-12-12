@@ -1457,10 +1457,6 @@
         {
           "num": "1",
           "name": "Johnson, Jaylon"
-        },
-        {
-          "num": "39",
-          "name": "Blackwell, Josh"
         }
       ],
       "SS": [
@@ -2677,6 +2673,10 @@
           "name": "Nowaske, Trevor"
         },
         {
+          "num": "35",
+          "name": "Bachie, Joe"
+        },
+        {
           "num": "57",
           "name": "Ogbongbemiga, Amen"
         }
@@ -2687,12 +2687,12 @@
           "name": "White, Devin"
         },
         {
-          "num": "40",
-          "name": "Britt, K.J."
+          "num": "52",
+          "name": "WAGNER, BOBBY"
         },
         {
-          "num": "35",
-          "name": "Bachie, Joe"
+          "num": "40",
+          "name": "Britt, K.J."
         }
       ],
       "LCB": [
@@ -3323,8 +3323,8 @@
           "name": "Travis, Jalen"
         },
         {
-          "num": "29",
-          "name": "Taylor-Britt, Cam"
+          "num": "67",
+          "name": "Tenuta, Luke"
         }
       ],
       "TE": [
@@ -4961,8 +4961,8 @@
           "name": "Baker Jr., Darrell"
         },
         {
-          "num": "24",
-          "name": "Dial Jr., Marcellas"
+          "num": "",
+          "name": "Stevenson Sr., Tyrique"
         }
       ],
       "SS": [
@@ -4991,14 +4991,18 @@
           "name": "Marshall Jr., Jason"
         },
         {
-          "num": "32",
-          "name": "Simpson, Jaylin"
+          "num": "24",
+          "name": "Dial Jr., Marcellas"
         }
       ],
       "NB": [
         {
           "num": "19",
           "name": "Louis, Kyle"
+        },
+        {
+          "num": "32",
+          "name": "Simpson, Jaylin"
         }
       ]
     }
@@ -5165,10 +5169,6 @@
         {
           "num": "15",
           "name": "Turner, Dallas"
-        },
-        {
-          "num": "52",
-          "name": "WARD, JIHAD"
         }
       ],
       "WLB": [
@@ -5401,10 +5401,6 @@
         {
           "num": "99",
           "name": "JONES, DAQUAN"
-        },
-        {
-          "num": "95",
-          "name": "Gregory, Eric"
         }
       ],
       "RDE": [
@@ -5519,6 +5515,10 @@
         {
           "num": "12",
           "name": "Olave, Chris"
+        },
+        {
+          "num": "13",
+          "name": "Tillman, Cedric"
         }
       ],
       "RWR": [
@@ -5627,10 +5627,6 @@
         {
           "num": "41",
           "name": "KAMARA, ALVIN"
-        },
-        {
-          "num": "43",
-          "name": "Donaldson, CJ"
         }
       ]
     },
@@ -6437,8 +6433,8 @@
           "name": "Campbell, Jihaad"
         },
         {
-          "num": "42",
-          "name": "Mondon Jr., Smael"
+          "num": "59",
+          "name": "Campbell, Chance"
         }
       ],
       "MLB": [
@@ -6447,8 +6443,8 @@
           "name": "Trotter Jr., Jeremiah"
         },
         {
-          "num": "59",
-          "name": "Campbell, Chance"
+          "num": "42",
+          "name": "Mondon Jr., Smael"
         }
       ],
       "ROLB": [
