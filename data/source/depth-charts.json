@@ -89,12 +89,12 @@
       ],
       "QB": [
         {
-          "num": "19",
-          "name": "Beck, Carson"
-        },
-        {
           "num": "15",
           "name": "Slovis, Kedon"
+        },
+        {
+          "num": "19",
+          "name": "Beck, Carson"
         },
         {
           "num": "9",
@@ -2839,16 +2839,12 @@
       ],
       "TE": [
         {
-          "num": "85",
-          "name": "Kraft, Tucker"
+          "num": "18",
+          "name": "SMITH, JONNU"
         },
         {
           "num": "86",
           "name": "Redman, Mark"
-        },
-        {
-          "num": "18",
-          "name": "SMITH, JONNU"
         }
       ],
       "QB": [
@@ -3483,18 +3479,14 @@
       ],
       "RCB": [
         {
-          "num": "1",
-          "name": "Gardner, Sauce"
+          "num": "29",
+          "name": "Taylor-Britt, Cam"
         }
       ],
       "NB": [
         {
           "num": "27",
           "name": "Walley, Justin"
-        },
-        {
-          "num": "29",
-          "name": "Taylor-Britt, Cam"
         },
         {
           "num": "34",
@@ -3961,10 +3953,6 @@
         {
           "num": "20",
           "name": "Williams, Nohl"
-        },
-        {
-          "num": "39",
-          "name": "Smith, Melvin"
         }
       ],
       "SS": [
@@ -4295,10 +4283,6 @@
         {
           "num": "77",
           "name": "Jackson, Alaric"
-        },
-        {
-          "num": "68",
-          "name": "QUESSENBERRY, DAVID"
         }
       ],
       "LG": [
@@ -4329,8 +4313,8 @@
       ],
       "RT": [
         {
-          "num": "71",
-          "name": "McClendon Jr., Warren"
+          "num": "68",
+          "name": "QUESSENBERRY, DAVID"
         },
         {
           "num": "79",
@@ -4507,6 +4491,10 @@
         {
           "num": "37",
           "name": "Lake, Quentin"
+        },
+        {
+          "num": "26",
+          "name": "Williams, Damarion"
         }
       ]
     }
@@ -6617,10 +6605,6 @@
           "name": "Nichols, Lew"
         },
         {
-          "num": "21",
-          "name": "Homer, Travis"
-        },
-        {
           "num": "29",
           "name": "Heidenreich, Eli"
         }
@@ -7377,12 +7361,12 @@
           "name": "Irving, Bucky"
         },
         {
-          "num": "18",
-          "name": "Williams, Josh"
-        },
-        {
           "num": "44",
           "name": "Tucker, Sean"
+        },
+        {
+          "num": "18",
+          "name": "Williams, Josh"
         }
       ]
     },
