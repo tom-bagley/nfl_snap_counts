@@ -665,10 +665,6 @@
       ],
       "RUSH": [
         {
-          "num": "91",
-          "name": "HENDRICKSON, TREY"
-        },
-        {
           "num": "9",
           "name": "Young, Zion"
         }
@@ -4129,10 +4125,6 @@
           "name": "Mitchell, Keaton"
         },
         {
-          "num": "42",
-          "name": "McLaughlin, Jaleel"
-        },
-        {
           "num": "39",
           "name": "Desrosiers, Gregory"
         }
@@ -4213,6 +4205,10 @@
       ],
       "LCB": [
         {
+          "num": "4",
+          "name": "Still, Tarheeb"
+        },
+        {
           "num": "26",
           "name": "JACKSON, DONTE"
         },
@@ -4257,8 +4253,8 @@
       ],
       "NB": [
         {
-          "num": "4",
-          "name": "Still, Tarheeb"
+          "num": "3",
+          "name": "JAMES JR., DERWIN"
         },
         {
           "num": "46",
@@ -5815,12 +5811,12 @@
       ],
       "C": [
         {
-          "num": "60",
-          "name": "Hudson, Bryan"
-        },
-        {
           "num": "61",
           "name": "Schmitz Jr., John Michael"
+        },
+        {
+          "num": "73",
+          "name": "Green, Kendrick"
         }
       ],
       "RG": [
@@ -7227,8 +7223,8 @@
           "name": "Green, Renardo"
         },
         {
-          "num": "22",
-          "name": "Hobbs, Nate"
+          "num": "28",
+          "name": "Prysock, Ephesians"
         }
       ],
       "SS": [
@@ -7253,8 +7249,8 @@
           "name": "Lenoir, Deommodore"
         },
         {
-          "num": "28",
-          "name": "Prysock, Ephesians"
+          "num": "22",
+          "name": "Hobbs, Nate"
         }
       ],
       "NB": [
