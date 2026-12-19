@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-18T20:05:17.566Z",
+    "generatedAt": "2026-12-19T19:18:41.050Z",
     "season": 2026,
     "teamCount": 138,
     "conferenceCount": 11,
     "rosterPlayerCount": 11869,
-    "depthSlotCount": 8631,
-    "matchedDepthSlots": 8182,
+    "depthSlotCount": 8629,
+    "matchedDepthSlots": 8180,
     "recruitingRatedCount": 7323,
     "currentAbilityRatedCount": 822,
     "transferRatedCount": 2312,
-    "transferPlayerCount": 3886,
-    "verifiedTransferHistoryCount": 2745,
+    "transferPlayerCount": 3884,
+    "verifiedTransferHistoryCount": 2743,
     "sources": {
       "depthCharts": "Ourlads",
       "recruiting": "On3",
@@ -51794,12 +51794,12 @@
           ],
           "NT": [
             {
-              "num": "92",
-              "name": "David Latu",
-              "normalizedName": "david latu",
-              "classRank": "RS SR/TR",
-              "isTransfer": true,
-              "playerId": "175367"
+              "num": "96",
+              "name": "Lopez Sanusi",
+              "normalizedName": "lopez sanusi",
+              "classRank": "RS SO",
+              "isTransfer": false,
+              "playerId": "236056"
             },
             {
               "num": "93",
@@ -51808,24 +51808,16 @@
               "classRank": "RS FR",
               "isTransfer": false,
               "playerId": null
-            },
-            {
-              "num": "58",
-              "name": "Deuce Alailefaleula",
-              "normalizedName": "deuce alailefaleula",
-              "classRank": "FR",
-              "isTransfer": false,
-              "playerId": "244838"
             }
           ],
           "DT": [
             {
-              "num": "97",
-              "name": "Mikaio Edward",
-              "normalizedName": "mikaio edward",
-              "classRank": "RS JR/TR",
+              "num": "92",
+              "name": "David Latu",
+              "normalizedName": "david latu",
+              "classRank": "RS SR/TR",
               "isTransfer": true,
-              "playerId": "88706"
+              "playerId": "175367"
             },
             {
               "num": "99",
@@ -51836,12 +51828,12 @@
               "playerId": "87965"
             },
             {
-              "num": "96",
-              "name": "Lopez Sanusi",
-              "normalizedName": "lopez sanusi",
-              "classRank": "RS SO",
+              "num": "58",
+              "name": "Deuce Alailefaleula",
+              "normalizedName": "deuce alailefaleula",
+              "classRank": "FR",
               "isTransfer": false,
-              "playerId": "236056"
+              "playerId": "244838"
             }
           ],
           "STUD": [
@@ -52015,8 +52007,8 @@
         }
       },
       "match": {
-        "slots": 55,
-        "matched": 53
+        "slots": 54,
+        "matched": 52
       }
     },
     {
@@ -303073,20 +303065,20 @@
           ],
           "TE": [
             {
-              "num": "9",
-              "name": "Luke Hasz",
-              "normalizedName": "luke hasz",
-              "classRank": "SR/TR",
-              "isTransfer": true,
-              "playerId": "80689"
-            },
-            {
               "num": "4",
               "name": "Caleb Odom",
               "normalizedName": "caleb odom",
               "classRank": "JR/TR",
               "isTransfer": true,
               "playerId": "147670"
+            },
+            {
+              "num": "9",
+              "name": "Luke Hasz",
+              "normalizedName": "luke hasz",
+              "classRank": "SR/TR",
+              "isTransfer": true,
+              "playerId": "80689"
             },
             {
               "num": "82",
@@ -486652,14 +486644,6 @@
               "playerId": "40051"
             },
             {
-              "num": "50",
-              "name": "Laurence Seymore III",
-              "normalizedName": "laurence seymore",
-              "classRank": "RS SR/TR",
-              "isTransfer": true,
-              "playerId": "78497"
-            },
-            {
               "num": "58",
               "name": "Devin Coleman",
               "normalizedName": "devin coleman",
@@ -487171,8 +487155,8 @@
         }
       },
       "match": {
-        "slots": 75,
-        "matched": 71
+        "slots": 74,
+        "matched": 70
       }
     },
     {
