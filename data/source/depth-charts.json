@@ -267,10 +267,6 @@
         {
           "num": "4",
           "name": "Dotson, Jahan"
-        },
-        {
-          "num": "88",
-          "name": "Collins, Beaux"
         }
       ],
       "SWR": [
@@ -3345,10 +3341,6 @@
           "name": "Ogletree, Drew"
         },
         {
-          "num": "86",
-          "name": "Mallory, Will"
-        },
-        {
           "num": "49",
           "name": "BROWN, PHARAOH"
         },
@@ -3431,8 +3423,8 @@
           "name": "Latu, Laiatu"
         },
         {
-          "num": "96",
-          "name": "LAWSON, CARL"
+          "num": "72",
+          "name": "Clemons, Micheal"
         }
       ],
       "WLB": [
@@ -3493,6 +3485,10 @@
         {
           "num": "29",
           "name": "Taylor-Britt, Cam"
+        },
+        {
+          "num": "33",
+          "name": "Harris, Kenneth"
         }
       ],
       "NB": [
@@ -4852,6 +4848,10 @@
         }
       ],
       "QB": [
+        {
+          "num": "2",
+          "name": "Willis, Malik"
+        },
         {
           "num": "14",
           "name": "McCord, Kyle"
@@ -6267,6 +6267,10 @@
         {
           "num": "80",
           "name": "Cooper, Darius"
+        },
+        {
+          "num": "82",
+          "name": "Ezukanma, Erik"
         }
       ],
       "RWR": [
@@ -6391,6 +6395,10 @@
         {
           "num": "98",
           "name": "Carter, Jalen"
+        },
+        {
+          "num": "96",
+          "name": "Hall, Gabe"
         }
       ],
       "NT": [
@@ -6417,6 +6425,10 @@
         {
           "num": "57",
           "name": "Epenesa, A.J."
+        },
+        {
+          "num": "50",
+          "name": "James-Newby, Keyshawn"
         }
       ],
       "WLB": [
@@ -6785,6 +6797,10 @@
         {
           "num": "10",
           "name": "KUPP, COOPER"
+        },
+        {
+          "num": "37",
+          "name": "Dansby, Michael"
         }
       ],
       "LT": [
@@ -6983,6 +6999,10 @@
         {
           "num": "20",
           "name": "Love, Julian"
+        },
+        {
+          "num": "43",
+          "name": "Hook, Maxen"
         }
       ],
       "FS": [
