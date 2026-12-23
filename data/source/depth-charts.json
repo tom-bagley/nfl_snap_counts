@@ -81,10 +81,6 @@
         {
           "num": "89",
           "name": "Long, Hunter"
-        },
-        {
-          "num": "47",
-          "name": "Quitoriano, Teagan"
         }
       ],
       "QB": [
@@ -1017,8 +1013,8 @@
       ],
       "RWR": [
         {
-          "num": "87",
-          "name": "Tremayne, Brycen"
+          "num": "13",
+          "name": "Metchie III, John"
         }
       ],
       "SWR": [
@@ -1027,8 +1023,8 @@
           "name": "Coker, Jalen"
         },
         {
-          "num": "13",
-          "name": "Metchie III, John"
+          "num": "87",
+          "name": "Tremayne, Brycen"
         }
       ],
       "LT": [
@@ -2127,8 +2123,12 @@
     "defense": {
       "DE": [
         {
-          "num": "92",
-          "name": "Williams, Quinnen"
+          "num": "90",
+          "name": "BULLARD, JONATHAN"
+        },
+        {
+          "num": "93",
+          "name": "Garcia, Elijah"
         }
       ],
       "NT": [
@@ -2137,18 +2137,18 @@
           "name": "CLARK, KENNY"
         },
         {
-          "num": "90",
-          "name": "BULLARD, JONATHAN"
+          "num": "91",
+          "name": "Ogbonnia, Otito"
         }
       ],
       "DT": [
         {
-          "num": "91",
-          "name": "Ogbonnia, Otito"
+          "num": "92",
+          "name": "Williams, Quinnen"
         },
         {
-          "num": "93",
-          "name": "Garcia, Elijah"
+          "num": "",
+          "name": "Pickens, Zacch"
         }
       ],
       "LOLB": [
@@ -2531,10 +2531,6 @@
         {
           "num": "14",
           "name": "St. Brown, Amon-Ra"
-        },
-        {
-          "num": "86",
-          "name": "CARTER, DEANDRE"
         }
       ],
       "LT": [
@@ -3445,15 +3441,15 @@
           "name": "Boettcher, Bryce"
         },
         {
-          "num": "58",
-          "name": "Ajiake, Austin"
-        },
-        {
           "num": "47",
           "name": "Weeks, West"
         }
       ],
       "MLB": [
+        {
+          "num": "58",
+          "name": "Ajiake, Austin"
+        },
         {
           "num": "44",
           "name": "Chambers, Tahj"
@@ -3545,12 +3541,12 @@
       ],
       "LT": [
         {
-          "num": "70",
-          "name": "Van Lanen, Cole"
-        },
-        {
           "num": "65",
           "name": "Mekari, Patrick"
+        },
+        {
+          "num": "79",
+          "name": "CHRISTIAN SR., GERON"
         }
       ],
       "LG": [
@@ -5981,10 +5977,6 @@
         {
           "num": "28",
           "name": "CAMPBELL, ELIJAH"
-        },
-        {
-          "num": "37",
-          "name": "THOMAS, TAVIERRE"
         }
       ],
       "FS": [
