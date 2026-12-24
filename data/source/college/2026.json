@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-23T20:54:16.606Z",
+    "generatedAt": "2026-12-24T20:52:38.839Z",
     "season": 2026,
     "teamCount": 138,
     "conferenceCount": 11,
     "rosterPlayerCount": 11869,
-    "depthSlotCount": 8605,
-    "matchedDepthSlots": 8146,
+    "depthSlotCount": 8597,
+    "matchedDepthSlots": 8124,
     "recruitingRatedCount": 7323,
     "currentAbilityRatedCount": 822,
     "transferRatedCount": 2312,
-    "transferPlayerCount": 3869,
-    "verifiedTransferHistoryCount": 2730,
+    "transferPlayerCount": 3862,
+    "verifiedTransferHistoryCount": 2726,
     "sources": {
       "depthCharts": "Ourlads",
       "recruiting": "On3",
@@ -2056,20 +2056,20 @@
               "playerId": "air-force:adam hrynciw"
             },
             {
+              "num": "19",
+              "name": "Grant Wayne",
+              "normalizedName": "grant wayne",
+              "classRank": "SR",
+              "isTransfer": false,
+              "playerId": "air-force:grant wayne"
+            },
+            {
               "num": "8",
               "name": "Jonah Dawson",
               "normalizedName": "jonah dawson",
               "classRank": "JR",
               "isTransfer": false,
               "playerId": "air-force:jonah dawson"
-            },
-            {
-              "num": "0",
-              "name": "Owen Chambers",
-              "normalizedName": "owen chambers",
-              "classRank": "SR",
-              "isTransfer": false,
-              "playerId": "air-force:owen chambers"
             },
             {
               "num": "36",
@@ -2082,12 +2082,12 @@
           ],
           "WR-Z": [
             {
-              "num": "19",
-              "name": "Grant Wayne",
-              "normalizedName": "grant wayne",
-              "classRank": "SR",
+              "num": "3",
+              "name": "Matt Long",
+              "normalizedName": "matt long",
+              "classRank": "JR",
               "isTransfer": false,
-              "playerId": "air-force:grant wayne"
+              "playerId": "air-force:matt long"
             },
             {
               "num": "18",
@@ -2096,6 +2096,14 @@
               "classRank": "JR",
               "isTransfer": false,
               "playerId": "air-force:mason hayes"
+            },
+            {
+              "num": "0",
+              "name": "Owen Chambers",
+              "normalizedName": "owen chambers",
+              "classRank": "SR",
+              "isTransfer": false,
+              "playerId": "air-force:owen chambers"
             },
             {
               "num": "29",
@@ -2134,20 +2142,20 @@
           ],
           "LG": [
             {
-              "num": "58",
-              "name": "TJ Tarascio",
-              "normalizedName": "tj tarascio",
-              "classRank": "SR",
-              "isTransfer": false,
-              "playerId": "air-force:tj tarascio"
-            },
-            {
               "num": "75",
               "name": "Alec Falk",
               "normalizedName": "alec falk",
               "classRank": "SR",
               "isTransfer": false,
               "playerId": "air-force:alec falk"
+            },
+            {
+              "num": "56",
+              "name": "Ian Fisher",
+              "normalizedName": "ian fisher",
+              "classRank": "SR",
+              "isTransfer": false,
+              "playerId": null
             }
           ],
           "C": [
@@ -2186,20 +2194,12 @@
           ],
           "RG": [
             {
-              "num": "72",
-              "name": "Jon Ashford",
-              "normalizedName": "jon ashford",
-              "classRank": "JR",
+              "num": "58",
+              "name": "TJ Tarascio",
+              "normalizedName": "tj tarascio",
+              "classRank": "SR",
               "isTransfer": false,
-              "playerId": "air-force:jon ashford"
-            },
-            {
-              "num": "57",
-              "name": "Brody Smith",
-              "normalizedName": "brody smith",
-              "classRank": "JR",
-              "isTransfer": false,
-              "playerId": "air-force:brody smith"
+              "playerId": "air-force:tj tarascio"
             },
             {
               "num": "67",
@@ -2208,6 +2208,14 @@
               "classRank": "SO",
               "isTransfer": false,
               "playerId": "air-force:cole anderson"
+            },
+            {
+              "num": "53",
+              "name": "Michael Ray",
+              "normalizedName": "michael ray",
+              "classRank": "SO",
+              "isTransfer": false,
+              "playerId": null
             }
           ],
           "RT": [
@@ -2220,20 +2228,20 @@
               "playerId": "air-force:luke vonderhaar"
             },
             {
+              "num": "64",
+              "name": "Caden Romo",
+              "normalizedName": "caden romo",
+              "classRank": "JR",
+              "isTransfer": false,
+              "playerId": null
+            },
+            {
               "num": "71",
               "name": "Marcus Roser",
               "normalizedName": "marcus roser",
               "classRank": "JR",
               "isTransfer": false,
               "playerId": "air-force:marcus roser"
-            },
-            {
-              "num": "66",
-              "name": "Jake Sulzberger",
-              "normalizedName": "jake sulzberger",
-              "classRank": "SO",
-              "isTransfer": false,
-              "playerId": "air-force:jake sulzberger"
             }
           ],
           "TE": [
@@ -2254,20 +2262,20 @@
               "playerId": "air-force:griffin stalfort"
             },
             {
-              "num": "84",
-              "name": "Samuel Rhoades V",
-              "normalizedName": "samuel rhoades",
-              "classRank": "JR",
-              "isTransfer": false,
-              "playerId": "air-force:samuel rhoades"
-            },
-            {
               "num": "85",
               "name": "Mitchell Blakeslee",
               "normalizedName": "mitchell blakeslee",
               "classRank": "SR",
               "isTransfer": false,
               "playerId": "air-force:mitchell blakeslee"
+            },
+            {
+              "num": "84",
+              "name": "Samuel Rhoades V",
+              "normalizedName": "samuel rhoades",
+              "classRank": "JR",
+              "isTransfer": false,
+              "playerId": "air-force:samuel rhoades"
             }
           ],
           "QB": [
@@ -2280,6 +2288,14 @@
               "playerId": "air-force:evan medders"
             },
             {
+              "num": "6",
+              "name": "Howard Fisher IV",
+              "normalizedName": "howard fisher",
+              "classRank": "FR",
+              "isTransfer": false,
+              "playerId": "air-force:howard fisher"
+            },
+            {
               "num": "11",
               "name": "Josh Johnson",
               "normalizedName": "josh johnson",
@@ -2288,22 +2304,30 @@
               "playerId": "air-force:josh johnson"
             },
             {
-              "num": "6",
-              "name": "Howard Fisher IV",
-              "normalizedName": "howard fisher",
-              "classRank": "FR",
+              "num": "13",
+              "name": "Maguire Martin",
+              "normalizedName": "maguire martin",
+              "classRank": "SR",
               "isTransfer": false,
-              "playerId": "air-force:howard fisher"
+              "playerId": null
+            },
+            {
+              "num": "7",
+              "name": "Cade Spradling",
+              "normalizedName": "cade spradling",
+              "classRank": "SO",
+              "isTransfer": false,
+              "playerId": null
             }
           ],
           "RB": [
             {
-              "num": "3",
-              "name": "Matt Long",
-              "normalizedName": "matt long",
-              "classRank": "JR",
+              "num": "44",
+              "name": "Rocco Conti",
+              "normalizedName": "rocco conti",
+              "classRank": "SR",
               "isTransfer": false,
-              "playerId": "air-force:matt long"
+              "playerId": null
             },
             {
               "num": "20",
@@ -2338,6 +2362,22 @@
               "classRank": "JR",
               "isTransfer": false,
               "playerId": "air-force:gage ladue"
+            },
+            {
+              "num": "45",
+              "name": "Omari Elias",
+              "normalizedName": "omari elias",
+              "classRank": "JR",
+              "isTransfer": false,
+              "playerId": null
+            },
+            {
+              "num": "34",
+              "name": "Oswaldo Morales",
+              "normalizedName": "oswaldo morales",
+              "classRank": "SO",
+              "isTransfer": false,
+              "playerId": null
             },
             {
               "num": "24",
@@ -2488,14 +2528,6 @@
               "playerId": "air-force:luke fisher"
             },
             {
-              "num": "39",
-              "name": "Brodie Mitchell",
-              "normalizedName": "brodie mitchell",
-              "classRank": "JR",
-              "isTransfer": false,
-              "playerId": "air-force:brodie mitchell"
-            },
-            {
               "num": "43",
               "name": "Seth McFarland",
               "normalizedName": "seth mcfarland",
@@ -2522,6 +2554,14 @@
               "playerId": "air-force:vinnie canosa"
             },
             {
+              "num": "32",
+              "name": "Andrew Jurasek",
+              "normalizedName": "andrew jurasek",
+              "classRank": "SO",
+              "isTransfer": false,
+              "playerId": null
+            },
+            {
               "num": "44",
               "name": "Jonah Bowman",
               "normalizedName": "jonah bowman",
@@ -2540,12 +2580,20 @@
               "playerId": "air-force:korey johnson"
             },
             {
-              "num": "4",
-              "name": "Mikhail Seiken",
-              "normalizedName": "mikhail seiken",
-              "classRank": "JR",
+              "num": "10",
+              "name": "Jerome Drain",
+              "normalizedName": "jerome drain",
+              "classRank": "SO",
               "isTransfer": false,
-              "playerId": "air-force:mikhail seiken"
+              "playerId": null
+            },
+            {
+              "num": "29",
+              "name": "Tayegan Briskey",
+              "normalizedName": "tayegan briskey",
+              "classRank": "FR",
+              "isTransfer": false,
+              "playerId": null
             }
           ],
           "SS": [
@@ -2566,12 +2614,12 @@
               "playerId": "air-force:cade paterson"
             },
             {
-              "num": "3",
-              "name": "Kyle Chen",
-              "normalizedName": "kyle chen",
-              "classRank": "JR",
+              "num": "12",
+              "name": "Jax Gates",
+              "normalizedName": "jax gates",
+              "classRank": "SO",
               "isTransfer": false,
-              "playerId": "air-force:kyle chen"
+              "playerId": "air-force:jax gates"
             }
           ],
           "FS": [
@@ -2584,12 +2632,12 @@
               "playerId": "air-force:max mustell"
             },
             {
-              "num": "13",
-              "name": "Joseph Kramlich",
-              "normalizedName": "joseph kramlich",
-              "classRank": "SO",
+              "num": "3",
+              "name": "Kyle Chen",
+              "normalizedName": "kyle chen",
+              "classRank": "JR",
               "isTransfer": false,
-              "playerId": "air-force:joseph kramlich"
+              "playerId": "air-force:kyle chen"
             },
             {
               "num": "20",
@@ -2598,17 +2646,17 @@
               "classRank": "JR",
               "isTransfer": false,
               "playerId": "air-force:jt tomescko"
-            },
-            {
-              "num": "12",
-              "name": "Jax Gates",
-              "normalizedName": "jax gates",
-              "classRank": "SO",
-              "isTransfer": false,
-              "playerId": "air-force:jax gates"
             }
           ],
           "RCB": [
+            {
+              "num": "4",
+              "name": "Mikhail Seiken",
+              "normalizedName": "mikhail seiken",
+              "classRank": "JR",
+              "isTransfer": false,
+              "playerId": "air-force:mikhail seiken"
+            },
             {
               "num": "17",
               "name": "Thomas Young",
@@ -2616,6 +2664,14 @@
               "classRank": "FR",
               "isTransfer": false,
               "playerId": "air-force:thomas young"
+            },
+            {
+              "num": "13",
+              "name": "Joseph Kramlich",
+              "normalizedName": "joseph kramlich",
+              "classRank": "SO",
+              "isTransfer": false,
+              "playerId": "air-force:joseph kramlich"
             }
           ],
           "NB": [
@@ -2626,14 +2682,6 @@
               "classRank": "SO",
               "isTransfer": false,
               "playerId": "air-force:alexander perez"
-            },
-            {
-              "num": "31",
-              "name": "Jayden Malbranche",
-              "normalizedName": "jayden malbranche",
-              "classRank": "SO",
-              "isTransfer": false,
-              "playerId": "air-force:jayden malbranche"
             },
             {
               "num": "27",
@@ -2647,8 +2695,8 @@
         }
       },
       "match": {
-        "slots": 69,
-        "matched": 69
+        "slots": 75,
+        "matched": 64
       }
     },
     {
@@ -330770,14 +330818,6 @@
               "playerId": "new-mexico:luke moga"
             },
             {
-              "num": "13",
-              "name": "Toa Fa'avae",
-              "normalizedName": "toa fa avae",
-              "classRank": "RS FR",
-              "isTransfer": false,
-              "playerId": "new-mexico:toa fa avae"
-            },
-            {
               "num": "3",
               "name": "Gabriel Motschenbacher",
               "normalizedName": "gabriel motschenbacher",
@@ -330802,14 +330842,6 @@
               "classRank": "JR/TR",
               "isTransfer": true,
               "playerId": "new-mexico:kiefer sibley"
-            },
-            {
-              "num": "22",
-              "name": "Scottre Humphrey",
-              "normalizedName": "scottre humphrey",
-              "classRank": "SR/TR",
-              "isTransfer": true,
-              "playerId": null
             },
             {
               "num": "8",
@@ -330966,20 +330998,20 @@
           ],
           "SS": [
             {
-              "num": "3",
-              "name": "CJ McBean",
-              "normalizedName": "cj mcbean",
-              "classRank": "SO",
-              "isTransfer": false,
-              "playerId": "new-mexico:cj mcbean"
-            },
-            {
               "num": "7",
               "name": "Tavian Combs",
               "normalizedName": "tavian combs",
               "classRank": "RS SR",
               "isTransfer": false,
               "playerId": "new-mexico:tavian combs"
+            },
+            {
+              "num": "3",
+              "name": "CJ McBean",
+              "normalizedName": "cj mcbean",
+              "classRank": "SO",
+              "isTransfer": false,
+              "playerId": "new-mexico:cj mcbean"
             }
           ],
           "FS": [
@@ -331039,8 +331071,8 @@
         }
       },
       "match": {
-        "slots": 54,
-        "matched": 53
+        "slots": 52,
+        "matched": 52
       }
     },
     {
@@ -395000,14 +395032,6 @@
         "offense": {
           "WR-X": [
             {
-              "num": "0",
-              "name": "Aaron Butler",
-              "normalizedName": "aaron butler",
-              "classRank": "RS SO/TR",
-              "isTransfer": true,
-              "playerId": "876"
-            },
-            {
               "num": "16",
               "name": "Cynai Thomas",
               "normalizedName": "cynai thomas",
@@ -395016,12 +395040,12 @@
               "playerId": "156461"
             },
             {
-              "num": "5",
-              "name": "Karson Boschma",
-              "normalizedName": "karson boschma",
-              "classRank": "RS SR/TR",
-              "isTransfer": true,
-              "playerId": "71368"
+              "num": "17",
+              "name": "Malachi Durant",
+              "normalizedName": "malachi durant",
+              "classRank": "RS SO",
+              "isTransfer": false,
+              "playerId": "81415"
             },
             {
               "num": "88",
@@ -395042,23 +395066,31 @@
               "playerId": "250129"
             },
             {
-              "num": "14",
-              "name": "Eddie Freauff",
-              "normalizedName": "eddie freauff",
-              "classRank": "RS SO",
-              "isTransfer": false,
-              "playerId": "236959"
+              "num": "0",
+              "name": "Aaron Butler",
+              "normalizedName": "aaron butler",
+              "classRank": "RS SO/TR",
+              "isTransfer": true,
+              "playerId": "876"
             },
             {
-              "num": "17",
-              "name": "Malachi Durant",
-              "normalizedName": "malachi durant",
-              "classRank": "RS SO",
-              "isTransfer": false,
-              "playerId": "81415"
+              "num": "5",
+              "name": "Karson Boschma",
+              "normalizedName": "karson boschma",
+              "classRank": "RS SR/TR",
+              "isTransfer": true,
+              "playerId": "71368"
             }
           ],
           "WR-SL": [
+            {
+              "num": "1",
+              "name": "Adonis McDaniel",
+              "normalizedName": "adonis mcdaniel",
+              "classRank": "RS JR/TR",
+              "isTransfer": true,
+              "playerId": "283865"
+            },
             {
               "num": "7",
               "name": "Bubba Hampton",
@@ -395128,20 +395160,20 @@
               "playerId": "147345"
             },
             {
-              "num": "58",
-              "name": "Jack Wagner",
-              "normalizedName": "jack wagner",
-              "classRank": "RS SO",
-              "isTransfer": false,
-              "playerId": null
-            },
-            {
               "num": "56",
               "name": "Carter Guillaume",
               "normalizedName": "carter guillaume",
               "classRank": "RS SO/TR",
               "isTransfer": true,
               "playerId": "247289"
+            },
+            {
+              "num": "58",
+              "name": "Jack Wagner",
+              "normalizedName": "jack wagner",
+              "classRank": "RS SO",
+              "isTransfer": false,
+              "playerId": null
             }
           ],
           "C": [
@@ -395208,20 +395240,20 @@
           ],
           "TE": [
             {
-              "num": "8",
-              "name": "DeCorion Temple",
-              "normalizedName": "decorion temple",
-              "classRank": "RS SR/TR",
-              "isTransfer": true,
-              "playerId": "146253"
-            },
-            {
               "num": "80",
               "name": "Eric Olsen",
               "normalizedName": "eric olsen",
               "classRank": "RS SR/TR",
               "isTransfer": true,
               "playerId": "285621"
+            },
+            {
+              "num": "8",
+              "name": "DeCorion Temple",
+              "normalizedName": "decorion temple",
+              "classRank": "RS SR/TR",
+              "isTransfer": true,
+              "playerId": "146253"
             },
             {
               "num": "82",
@@ -395250,14 +395282,6 @@
           ],
           "QB": [
             {
-              "num": "2",
-              "name": "Braden Atkinson",
-              "normalizedName": "braden atkinson",
-              "classRank": "SO/TR",
-              "isTransfer": true,
-              "playerId": "238438"
-            },
-            {
               "num": "6",
               "name": "Maalik Murphy",
               "normalizedName": "maalik murphy",
@@ -395275,6 +395299,14 @@
             }
           ],
           "RB": [
+            {
+              "num": "34",
+              "name": "Jake Reichle",
+              "normalizedName": "jake reichle",
+              "classRank": "RS SR",
+              "isTransfer": false,
+              "playerId": "150316"
+            },
             {
               "num": "23",
               "name": "AJ Newberry",
@@ -395298,14 +395330,6 @@
               "classRank": "RS SO",
               "isTransfer": false,
               "playerId": "175693"
-            },
-            {
-              "num": "34",
-              "name": "Jake Reichle",
-              "normalizedName": "jake reichle",
-              "classRank": "RS SR",
-              "isTransfer": false,
-              "playerId": "150316"
             },
             {
               "num": "22",
@@ -395336,6 +395360,14 @@
               "playerId": "240462"
             },
             {
+              "num": "58",
+              "name": "Adrian Onyiego",
+              "normalizedName": "adrian onyiego",
+              "classRank": "RS SO/TR",
+              "isTransfer": true,
+              "playerId": "179898"
+            },
+            {
               "num": "17",
               "name": "Ish Findlayter",
               "normalizedName": "ish findlayter",
@@ -395354,20 +395386,20 @@
               "playerId": "52206"
             },
             {
-              "num": "97",
-              "name": "Tyler Bailey",
-              "normalizedName": "tyler bailey",
-              "classRank": "JR/TR",
-              "isTransfer": true,
-              "playerId": "145754"
-            },
-            {
               "num": "91",
               "name": "Jaylen Hill",
               "normalizedName": "jaylen hill",
               "classRank": "RS FR",
               "isTransfer": false,
               "playerId": null
+            },
+            {
+              "num": "97",
+              "name": "Tyler Bailey",
+              "normalizedName": "tyler bailey",
+              "classRank": "JR/TR",
+              "isTransfer": true,
+              "playerId": "145754"
             },
             {
               "num": "93",
@@ -395422,14 +395454,6 @@
               "playerId": "241149"
             },
             {
-              "num": "50",
-              "name": "Will Haverland",
-              "normalizedName": "will haverland",
-              "classRank": "RS SO",
-              "isTransfer": false,
-              "playerId": "180802"
-            },
-            {
               "num": "18",
               "name": "Jarrel Comer",
               "normalizedName": "jarrel comer",
@@ -395438,12 +395462,12 @@
               "playerId": "283873"
             },
             {
-              "num": "58",
-              "name": "Adrian Onyiego",
-              "normalizedName": "adrian onyiego",
-              "classRank": "RS SO/TR",
-              "isTransfer": true,
-              "playerId": "179898"
+              "num": "50",
+              "name": "Will Haverland",
+              "normalizedName": "will haverland",
+              "classRank": "RS SO",
+              "isTransfer": false,
+              "playerId": "180802"
             }
           ],
           "WLB": [
@@ -395456,12 +395480,12 @@
               "playerId": "39950"
             },
             {
-              "num": "9",
-              "name": "Raesjon Davis",
-              "normalizedName": "raesjon davis",
-              "classRank": "RS SR/TR",
+              "num": "3",
+              "name": "Jabari Odoemenem",
+              "normalizedName": "jabari odoemenem",
+              "classRank": "SR/TR",
               "isTransfer": true,
-              "playerId": "97933"
+              "playerId": "174377"
             },
             {
               "num": "47",
@@ -395482,12 +395506,12 @@
               "playerId": "238425"
             },
             {
-              "num": "3",
-              "name": "Jabari Odoemenem",
-              "normalizedName": "jabari odoemenem",
-              "classRank": "SR/TR",
+              "num": "9",
+              "name": "Raesjon Davis",
+              "normalizedName": "raesjon davis",
+              "classRank": "RS SR/TR",
               "isTransfer": true,
-              "playerId": "174377"
+              "playerId": "97933"
             },
             {
               "num": "54",
@@ -395602,14 +395626,6 @@
               "playerId": "283895"
             },
             {
-              "num": "0",
-              "name": "Harlem Howard",
-              "normalizedName": "harlem howard",
-              "classRank": "RS JR/TR",
-              "isTransfer": true,
-              "playerId": "156528"
-            },
-            {
               "num": "29",
               "name": "Zephen Walker",
               "normalizedName": "zephen walker",
@@ -395620,20 +395636,20 @@
           ],
           "RCB": [
             {
-              "num": "22",
-              "name": "Isaiah Houi",
-              "normalizedName": "isaiah houi",
-              "classRank": "JR/TR",
-              "isTransfer": true,
-              "playerId": "285618"
-            },
-            {
               "num": "19",
               "name": "Trey Glasper",
               "normalizedName": "trey glasper",
               "classRank": "SO",
               "isTransfer": false,
               "playerId": "238380"
+            },
+            {
+              "num": "22",
+              "name": "Isaiah Houi",
+              "normalizedName": "isaiah houi",
+              "classRank": "JR/TR",
+              "isTransfer": true,
+              "playerId": "285618"
             },
             {
               "num": "38",
@@ -395647,8 +395663,8 @@
         }
       },
       "match": {
-        "slots": 75,
-        "matched": 70
+        "slots": 73,
+        "matched": 68
       }
     },
     {
@@ -460594,6 +460610,14 @@
               "playerId": "107498"
             },
             {
+              "num": "60",
+              "name": "Nick Fattig",
+              "normalizedName": "nick fattig",
+              "classRank": "RS JR/TR",
+              "isTransfer": true,
+              "playerId": "150621"
+            },
+            {
               "num": "70",
               "name": "Blaise Thomassie",
               "normalizedName": "blaise thomassie",
@@ -461029,8 +461053,8 @@
         }
       },
       "match": {
-        "slots": 68,
-        "matched": 68
+        "slots": 69,
+        "matched": 69
       }
     },
     {
@@ -512262,32 +512286,6 @@
               "playerId": "35690"
             },
             {
-              "num": "8",
-              "name": "Bredell Richardson",
-              "normalizedName": "bredell richardson",
-              "classRank": "RS SO/TR",
-              "isTransfer": true,
-              "playerId": "13657"
-            }
-          ],
-          "WR-Z": [
-            {
-              "num": "5",
-              "name": "Anthony Brown-Stephens",
-              "normalizedName": "anthony brown stephens",
-              "classRank": "RS SR/TR",
-              "isTransfer": true,
-              "playerId": "5924"
-            },
-            {
-              "num": "17",
-              "name": "Oliver Mitchell Jr.",
-              "normalizedName": "oliver mitchell",
-              "classRank": "SO",
-              "isTransfer": false,
-              "playerId": "240471"
-            },
-            {
               "num": "85",
               "name": "Gabe Daniels",
               "normalizedName": "gabe daniels",
@@ -512296,15 +512294,25 @@
               "playerId": "180670"
             }
           ],
-          "WR-H": [
+          "WR-Z": [
             {
-              "num": "16",
-              "name": "Garrett Mmahat",
-              "normalizedName": "garrett mmahat",
-              "classRank": "RS SR",
-              "isTransfer": false,
-              "playerId": "45021"
+              "num": "8",
+              "name": "Bredell Richardson",
+              "normalizedName": "bredell richardson",
+              "classRank": "RS SO/TR",
+              "isTransfer": true,
+              "playerId": "13657"
             },
+            {
+              "num": "17",
+              "name": "Oliver Mitchell Jr.",
+              "normalizedName": "oliver mitchell",
+              "classRank": "SO",
+              "isTransfer": false,
+              "playerId": "240471"
+            }
+          ],
+          "WR-H": [
             {
               "num": "1",
               "name": "Zycarl Lewis Jr.",
@@ -512334,20 +512342,20 @@
           ],
           "LG": [
             {
+              "num": "78",
+              "name": "Reese Baker",
+              "normalizedName": "reese baker",
+              "classRank": "RS SO",
+              "isTransfer": false,
+              "playerId": "162317"
+            },
+            {
               "num": "76",
               "name": "Gresham Perry",
               "normalizedName": "gresham perry",
               "classRank": "RS FR",
               "isTransfer": false,
               "playerId": "236090"
-            },
-            {
-              "num": "71",
-              "name": "Riley Rushing",
-              "normalizedName": "riley rushing",
-              "classRank": "JR/TR",
-              "isTransfer": true,
-              "playerId": "286189"
             }
           ],
           "C": [
@@ -512358,9 +512366,7 @@
               "classRank": "SO/TR",
               "isTransfer": true,
               "playerId": "175319"
-            }
-          ],
-          "RG": [
+            },
             {
               "num": "51",
               "name": "John Bock II",
@@ -512368,7 +512374,9 @@
               "classRank": "RS SR/TR",
               "isTransfer": true,
               "playerId": "149914"
-            },
+            }
+          ],
+          "RG": [
             {
               "num": "67",
               "name": "Tylan George",
@@ -512376,16 +512384,24 @@
               "classRank": "FR",
               "isTransfer": false,
               "playerId": "242807"
+            },
+            {
+              "num": "71",
+              "name": "Riley Rushing",
+              "normalizedName": "riley rushing",
+              "classRank": "JR/TR",
+              "isTransfer": true,
+              "playerId": "286189"
             }
           ],
           "RT": [
             {
-              "num": "78",
-              "name": "Reese Baker",
-              "normalizedName": "reese baker",
-              "classRank": "RS SO",
+              "num": "77",
+              "name": "Darion Reed",
+              "normalizedName": "darion reed",
+              "classRank": "RS JR",
               "isTransfer": false,
-              "playerId": "162317"
+              "playerId": "157316"
             },
             {
               "num": "52",
@@ -512406,14 +512422,6 @@
               "playerId": "246962"
             },
             {
-              "num": "86",
-              "name": "Gabe Lovorn",
-              "normalizedName": "gabe lovorn",
-              "classRank": "SO",
-              "isTransfer": false,
-              "playerId": "235988"
-            },
-            {
               "num": "87",
               "name": "Cameron Roberts",
               "normalizedName": "cameron roberts",
@@ -512428,6 +512436,14 @@
               "classRank": "RS JR/TR",
               "isTransfer": true,
               "playerId": "147625"
+            },
+            {
+              "num": "89",
+              "name": "DJ Cicero",
+              "normalizedName": "dj cicero",
+              "classRank": "RS SO",
+              "isTransfer": false,
+              "playerId": null
             }
           ],
           "QB": [
@@ -512440,12 +512456,12 @@
               "playerId": "180443"
             },
             {
-              "num": "3",
-              "name": "Kadin Semonza",
-              "normalizedName": "kadin semonza",
-              "classRank": "RS JR/TR",
-              "isTransfer": true,
-              "playerId": "70415"
+              "num": "14",
+              "name": "Dagan Bruno",
+              "normalizedName": "dagan bruno",
+              "classRank": "RS SO",
+              "isTransfer": false,
+              "playerId": null
             },
             {
               "num": "9",
@@ -512454,25 +512470,9 @@
               "classRank": "RS SR/TR",
               "isTransfer": true,
               "playerId": "123766"
-            },
-            {
-              "num": "14",
-              "name": "Dagan Bruno",
-              "normalizedName": "dagan bruno",
-              "classRank": "RS SO",
-              "isTransfer": false,
-              "playerId": null
             }
           ],
           "RB": [
-            {
-              "num": "0",
-              "name": "Maurice Turner",
-              "normalizedName": "maurice turner",
-              "classRank": "RS SR/TR",
-              "isTransfer": true,
-              "playerId": "86489"
-            },
             {
               "num": "6",
               "name": "Johnnie Daniels",
@@ -512480,6 +512480,14 @@
               "classRank": "RS SR/TR",
               "isTransfer": true,
               "playerId": "238873"
+            },
+            {
+              "num": "0",
+              "name": "Maurice Turner",
+              "normalizedName": "maurice turner",
+              "classRank": "RS SR/TR",
+              "isTransfer": true,
+              "playerId": "86489"
             },
             {
               "num": "12",
@@ -512490,20 +512498,20 @@
               "playerId": "59029"
             },
             {
-              "num": "25",
-              "name": "Jamauri McClure",
-              "normalizedName": "jamauri mcclure",
-              "classRank": "RS SO",
-              "isTransfer": false,
-              "playerId": "179106"
-            },
-            {
               "num": "21",
               "name": "DJ Dugar",
               "normalizedName": "dj dugar",
               "classRank": "RS FR/TR",
               "isTransfer": true,
               "playerId": "157911"
+            },
+            {
+              "num": "24",
+              "name": "Jake Randle",
+              "normalizedName": "jake randle",
+              "classRank": "FR",
+              "isTransfer": false,
+              "playerId": "260842"
             }
           ]
         },
@@ -512535,14 +512543,6 @@
             }
           ],
           "NT": [
-            {
-              "num": "70",
-              "name": "Kameron Hamilton",
-              "normalizedName": "kameron hamilton",
-              "classRank": "GR",
-              "isTransfer": false,
-              "playerId": "149959"
-            },
             {
               "num": "98",
               "name": "PaLanding Drammeh",
@@ -512610,14 +512610,6 @@
               "classRank": "RS JR",
               "isTransfer": false,
               "playerId": "153773"
-            },
-            {
-              "num": "40",
-              "name": "Warren Roberts Jr.",
-              "normalizedName": "warren roberts",
-              "classRank": "RS FR",
-              "isTransfer": false,
-              "playerId": "240459"
             },
             {
               "num": "10",
@@ -512722,14 +512714,6 @@
               "classRank": "RS JR/TR",
               "isTransfer": true,
               "playerId": "151534"
-            },
-            {
-              "num": "22",
-              "name": "Justin Agu",
-              "normalizedName": "justin agu",
-              "classRank": "GR/TR",
-              "isTransfer": true,
-              "playerId": "69000"
             }
           ],
           "SS": [
@@ -512813,8 +512797,8 @@
         }
       },
       "match": {
-        "slots": 64,
-        "matched": 58
+        "slots": 59,
+        "matched": 52
       }
     },
     {
@@ -600838,14 +600822,6 @@
               "playerId": "wyoming:charlie coenen"
             },
             {
-              "num": "5",
-              "name": "Justin Popovich",
-              "normalizedName": "justin popovich",
-              "classRank": "RS JR/TR",
-              "isTransfer": true,
-              "playerId": "wyoming:justin popovich"
-            },
-            {
               "num": "12",
               "name": "Bricen Brantley",
               "normalizedName": "bricen brantley",
@@ -600855,14 +600831,6 @@
             }
           ],
           "WR-Z": [
-            {
-              "num": "9",
-              "name": "Jackson Holman",
-              "normalizedName": "jackson holman",
-              "classRank": "RS JR/TR",
-              "isTransfer": true,
-              "playerId": "wyoming:jackson holman"
-            },
             {
               "num": "4",
               "name": "Ke'Lyn Washom",
@@ -600918,12 +600886,20 @@
           ],
           "LG": [
             {
-              "num": "77",
-              "name": "Josiah Petaia",
-              "normalizedName": "josiah petaia",
-              "classRank": "RS SO/TR",
-              "isTransfer": true,
-              "playerId": "wyoming:josiah petaia"
+              "num": "55",
+              "name": "Kalvin Janssen",
+              "normalizedName": "kalvin janssen",
+              "classRank": "RS FR",
+              "isTransfer": false,
+              "playerId": null
+            },
+            {
+              "num": "66",
+              "name": "Johnathan Bush",
+              "normalizedName": "johnathan bush",
+              "classRank": "RS FR",
+              "isTransfer": false,
+              "playerId": "wyoming:johnathan bush"
             }
           ],
           "C": [
@@ -600964,12 +600940,12 @@
           ],
           "RT": [
             {
-              "num": "63",
-              "name": "Braylon Jenkins",
-              "normalizedName": "braylon jenkins",
-              "classRank": "RS SO",
-              "isTransfer": false,
-              "playerId": "wyoming:braylon jenkins"
+              "num": "77",
+              "name": "Josiah Petaia",
+              "normalizedName": "josiah petaia",
+              "classRank": "RS SO/TR",
+              "isTransfer": true,
+              "playerId": "wyoming:josiah petaia"
             },
             {
               "num": "73",
@@ -601024,6 +601000,14 @@
           ],
           "QB": [
             {
+              "num": "6",
+              "name": "Tyler Hughes",
+              "normalizedName": "tyler hughes",
+              "classRank": "RS SR/TR",
+              "isTransfer": true,
+              "playerId": null
+            },
+            {
               "num": "14",
               "name": "Landon Sims",
               "normalizedName": "landon sims",
@@ -601042,28 +601026,12 @@
           ],
           "RB": [
             {
-              "num": "1",
-              "name": "Samuel Harris",
-              "normalizedName": "samuel harris",
-              "classRank": "SO",
-              "isTransfer": false,
-              "playerId": "wyoming:samuel harris"
-            },
-            {
               "num": "8",
               "name": "Markell Holman",
               "normalizedName": "markell holman",
               "classRank": "SR/TR",
               "isTransfer": true,
               "playerId": "wyoming:markell holman"
-            },
-            {
-              "num": "21",
-              "name": "Nico Hamilton",
-              "normalizedName": "nico hamilton",
-              "classRank": "RS SO",
-              "isTransfer": false,
-              "playerId": "wyoming:nico hamilton"
             },
             {
               "num": "20",
@@ -601078,90 +601046,12 @@
         "defense": {
           "LDE": [
             {
-              "num": "21",
-              "name": "Jack Dunkley",
-              "normalizedName": "jack dunkley",
-              "classRank": "SR/TR",
-              "isTransfer": true,
-              "playerId": "wyoming:jack dunkley"
-            },
-            {
-              "num": "99",
-              "name": "Donnie Wingate",
-              "normalizedName": "donnie wingate",
-              "classRank": "RS SR/TR",
-              "isTransfer": true,
-              "playerId": "wyoming:donnie wingate"
-            },
-            {
               "num": "90",
               "name": "Cade Brook",
               "normalizedName": "cade brook",
               "classRank": "RS FR",
               "isTransfer": false,
               "playerId": "wyoming:cade brook"
-            }
-          ],
-          "NT": [
-            {
-              "num": "92",
-              "name": "Dante Drake",
-              "normalizedName": "dante drake",
-              "classRank": "RS JR",
-              "isTransfer": false,
-              "playerId": "wyoming:dante drake"
-            },
-            {
-              "num": "50",
-              "name": "Tanielu Maafala-Barbasa",
-              "normalizedName": "tanielu maafala barbasa",
-              "classRank": "FR",
-              "isTransfer": false,
-              "playerId": "wyoming:tanielu maafala barbasa"
-            },
-            {
-              "num": "53",
-              "name": "Tegen Seeds",
-              "normalizedName": "tegen seeds",
-              "classRank": "RS SO",
-              "isTransfer": false,
-              "playerId": "wyoming:tegen seeds"
-            }
-          ],
-          "DT": [
-            {
-              "num": "98",
-              "name": "Jayden Williams",
-              "normalizedName": "jayden williams",
-              "classRank": "RS JR",
-              "isTransfer": false,
-              "playerId": "wyoming:jayden williams"
-            },
-            {
-              "num": "44",
-              "name": "Ja'Quan Redfern",
-              "normalizedName": "ja quan redfern",
-              "classRank": "RS JR/TR",
-              "isTransfer": true,
-              "playerId": "316881"
-            },
-            {
-              "num": "97",
-              "name": "Alex Haswell",
-              "normalizedName": "alex haswell",
-              "classRank": "RS SO",
-              "isTransfer": false,
-              "playerId": "wyoming:alex haswell"
-            }
-          ],
-          "RDE": [
-            {
-              "num": "11",
-              "name": "Esaia Bogar",
-              "normalizedName": "esaia bogar",
-              "classRank": "SR/TR",
-              "isTransfer": true,
-              "playerId": "wyoming:esaia bogar"
             },
             {
               "num": "55",
@@ -601180,15 +601070,77 @@
               "playerId": "wyoming:thaddeus gianaris"
             }
           ],
-          "WLB": [
+          "LDT": [
             {
-              "num": "26",
-              "name": "Gary Rutherford",
-              "normalizedName": "gary rutherford",
+              "num": "98",
+              "name": "Jayden Williams",
+              "normalizedName": "jayden williams",
+              "classRank": "RS JR",
+              "isTransfer": false,
+              "playerId": "wyoming:jayden williams"
+            },
+            {
+              "num": "50",
+              "name": "Tanielu Maafala-Barbasa",
+              "normalizedName": "tanielu maafala barbasa",
+              "classRank": "FR",
+              "isTransfer": false,
+              "playerId": "wyoming:tanielu maafala barbasa"
+            },
+            {
+              "num": "53",
+              "name": "Tegen Seeds",
+              "normalizedName": "tegen seeds",
               "classRank": "RS SO",
               "isTransfer": false,
-              "playerId": "wyoming:gary rutherford"
+              "playerId": "wyoming:tegen seeds"
+            }
+          ],
+          "RDT": [
+            {
+              "num": "44",
+              "name": "Ja'Quan Redfern",
+              "normalizedName": "ja quan redfern",
+              "classRank": "RS JR/TR",
+              "isTransfer": true,
+              "playerId": "316881"
             },
+            {
+              "num": "92",
+              "name": "Dante Drake",
+              "normalizedName": "dante drake",
+              "classRank": "RS JR",
+              "isTransfer": false,
+              "playerId": "wyoming:dante drake"
+            },
+            {
+              "num": "97",
+              "name": "Alex Haswell",
+              "normalizedName": "alex haswell",
+              "classRank": "RS SO",
+              "isTransfer": false,
+              "playerId": "wyoming:alex haswell"
+            }
+          ],
+          "RDE": [
+            {
+              "num": "99",
+              "name": "Donnie Wingate",
+              "normalizedName": "donnie wingate",
+              "classRank": "RS SR/TR",
+              "isTransfer": true,
+              "playerId": "wyoming:donnie wingate"
+            },
+            {
+              "num": "21",
+              "name": "Jack Dunkley",
+              "normalizedName": "jack dunkley",
+              "classRank": "SR/TR",
+              "isTransfer": true,
+              "playerId": "wyoming:jack dunkley"
+            }
+          ],
+          "WLB": [
             {
               "num": "34",
               "name": "Steven Perez",
@@ -601226,14 +601178,6 @@
           ],
           "LCB": [
             {
-              "num": "9",
-              "name": "Dainsus Miller",
-              "normalizedName": "dainsus miller",
-              "classRank": "SR/TR",
-              "isTransfer": true,
-              "playerId": "wyoming:dainsus miller"
-            },
-            {
               "num": "0",
               "name": "Tyson Shamsid-Deen",
               "normalizedName": "tyson shamsid deen",
@@ -601242,12 +601186,12 @@
               "playerId": "wyoming:tyson shamsid deen"
             },
             {
-              "num": "3",
-              "name": "Ian Bell",
-              "normalizedName": "ian bell",
-              "classRank": "SR",
-              "isTransfer": false,
-              "playerId": "wyoming:ian bell"
+              "num": "9",
+              "name": "Dainsus Miller",
+              "normalizedName": "dainsus miller",
+              "classRank": "SR/TR",
+              "isTransfer": true,
+              "playerId": "wyoming:dainsus miller"
             }
           ],
           "SS": [
@@ -601278,12 +601222,12 @@
               "playerId": "wyoming:jones thomas"
             },
             {
-              "num": "22",
-              "name": "Jaden DaCosta",
-              "normalizedName": "jaden dacosta",
-              "classRank": "RS JR/TR",
-              "isTransfer": true,
-              "playerId": "wyoming:jaden dacosta"
+              "num": "13",
+              "name": "Elvin Ampofo",
+              "normalizedName": "elvin ampofo",
+              "classRank": "RS FR",
+              "isTransfer": false,
+              "playerId": null
             }
           ],
           "RCB": [
@@ -601294,14 +601238,6 @@
               "classRank": "FR",
               "isTransfer": false,
               "playerId": "wyoming:therman williams"
-            },
-            {
-              "num": "15",
-              "name": "David Leonard",
-              "normalizedName": "david leonard",
-              "classRank": "RS SO",
-              "isTransfer": false,
-              "playerId": "wyoming:david leonard"
             },
             {
               "num": "12",
@@ -601333,8 +601269,8 @@
         }
       },
       "match": {
-        "slots": 57,
-        "matched": 57
+        "slots": 51,
+        "matched": 48
       }
     }
   ]
