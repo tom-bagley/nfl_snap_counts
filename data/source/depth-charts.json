@@ -1635,6 +1635,10 @@
         {
           "num": "25",
           "name": "Brooks, Tahj"
+        },
+        {
+          "num": "36",
+          "name": "Milton, Kendall"
         }
       ]
     },
@@ -1647,6 +1651,10 @@
         {
           "num": "52",
           "name": "Johnson, Cedric"
+        },
+        {
+          "num": "51",
+          "name": "Foskey, Isaiah"
         }
       ],
       "NT": [
@@ -1695,6 +1703,10 @@
         {
           "num": "47",
           "name": "Bozeman, Swayze"
+        },
+        {
+          "num": "45",
+          "name": "Kiser, Jack"
         }
       ],
       "MLB": [
@@ -1703,8 +1715,8 @@
           "name": "Carter, Barrett"
         },
         {
-          "num": "45",
-          "name": "Kiser, Jack"
+          "num": "42",
+          "name": "BURKS, OREN"
         },
         {
           "num": "43",
@@ -1727,8 +1739,8 @@
           "name": "Battle, Jordan"
         },
         {
-          "num": "29",
-          "name": "DUGGER, KYLE"
+          "num": "22",
+          "name": "Yeast, Russ"
         }
       ],
       "FS": [
@@ -1755,10 +1767,6 @@
         {
           "num": "28",
           "name": "Newton, Josh"
-        },
-        {
-          "num": "35",
-          "name": "DAVIS, JALEN"
         }
       ]
     }
@@ -3469,18 +3477,22 @@
           "name": "Boettcher, Bryce"
         },
         {
-          "num": "47",
-          "name": "Weeks, West"
-        }
-      ],
-      "MLB": [
-        {
           "num": "58",
           "name": "Ajiake, Austin"
         },
         {
           "num": "44",
           "name": "Chambers, Tahj"
+        }
+      ],
+      "MLB": [
+        {
+          "num": "51",
+          "name": "Davis-Gaither, Akeem"
+        },
+        {
+          "num": "47",
+          "name": "Weeks, West"
         }
       ],
       "LCB": [
@@ -4461,6 +4473,10 @@
         {
           "num": "56",
           "name": "Dolac, Shaun"
+        },
+        {
+          "num": "58",
+          "name": "Rhattigan, Jon"
         }
       ],
       "RILB": [
@@ -6151,12 +6167,12 @@
       ],
       "RB": [
         {
-          "num": "20",
-          "name": "Hall, Breece"
-        },
-        {
           "num": "0",
           "name": "Allen, Braelon"
+        },
+        {
+          "num": "20",
+          "name": "Hall, Breece"
         },
         {
           "num": "32",
@@ -7033,6 +7049,10 @@
         {
           "num": "28",
           "name": "Pritchett, Nehemiah"
+        },
+        {
+          "num": "37",
+          "name": "Dansby, Michael"
         }
       ],
       "SS": [
@@ -7579,16 +7599,16 @@
         {
           "num": "5",
           "name": "Ayomanor, Elic"
-        },
-        {
-          "num": "0",
-          "name": "RIDLEY, CALVIN"
         }
       ],
       "RWR": [
         {
           "num": "14",
           "name": "Tate, Carnell"
+        },
+        {
+          "num": "0",
+          "name": "RIDLEY, CALVIN"
         }
       ],
       "SWR": [
