@@ -639,10 +639,6 @@
         {
           "num": "98",
           "name": "Jones, Travis"
-        },
-        {
-          "num": "94",
-          "name": "JENKINS, JOHN"
         }
       ],
       "DT": [
@@ -703,6 +699,10 @@
         {
           "num": "27",
           "name": "Tampa Jr., T.J."
+        },
+        {
+          "num": "31",
+          "name": "Kone, Bilhal"
         }
       ],
       "SS": [
@@ -849,6 +849,10 @@
         {
           "num": "83",
           "name": "Latu, Keleki"
+        },
+        {
+          "num": "",
+          "name": "Davidson, Zach"
         }
       ],
       "QB": [
@@ -2529,20 +2533,12 @@
         {
           "num": "1",
           "name": "Williams, Jameson"
-        },
-        {
-          "num": "80",
-          "name": "WILSON JR., CEDRICK"
         }
       ],
       "SWR": [
         {
           "num": "14",
           "name": "St. Brown, Amon-Ra"
-        },
-        {
-          "num": "9",
-          "name": "Jackson, Lucky"
         }
       ],
       "LT": [
@@ -2721,12 +2717,12 @@
           "name": "McCreary, Roger"
         },
         {
-          "num": "2",
-          "name": "Rakestraw Jr., Ennis"
-        },
-        {
           "num": "30",
           "name": "Dorsey, Khalil"
+        },
+        {
+          "num": "2",
+          "name": "Rakestraw Jr., Ennis"
         }
       ],
       "SS": [
@@ -4865,6 +4861,10 @@
         {
           "num": "89",
           "name": "Kacmarek, Will"
+        },
+        {
+          "num": "87",
+          "name": "Watson, Tre"
         }
       ],
       "QB": [
@@ -5432,7 +5432,7 @@
       "LOLB": [
         {
           "num": "5",
-          "name": "Jones, Dre'Mont"
+          "name": "JONES, DRE'MONT"
         },
         {
           "num": "50",
@@ -5865,12 +5865,12 @@
           "name": "MANHERTZ, CHRIS"
         },
         {
-          "num": "86",
-          "name": "Fidone II, Thomas"
-        },
-        {
           "num": "84",
           "name": "Johnson, Theo"
+        },
+        {
+          "num": "86",
+          "name": "Fidone II, Thomas"
         }
       ],
       "QB": [
@@ -6027,10 +6027,6 @@
         {
           "num": "22",
           "name": "Phillips, Dru"
-        },
-        {
-          "num": "39",
-          "name": "Brownlee Jr., Jarvis"
         }
       ]
     }
@@ -6081,10 +6077,6 @@
         {
           "num": "64",
           "name": "Parham, Dylan"
-        },
-        {
-          "num": "67",
-          "name": "Meredith, Jordan"
         }
       ],
       "C": [
@@ -6097,6 +6089,10 @@
         {
           "num": "66",
           "name": "Tippmann, Joe"
+        },
+        {
+          "num": "72",
+          "name": "Cooper, Anez"
         }
       ],
       "RT": [
