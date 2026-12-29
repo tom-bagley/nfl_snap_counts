@@ -1,17 +1,17 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-27T20:02:01.583Z",
+    "generatedAt": "2026-12-29T00:18:22.667Z",
     "season": 2026,
     "teamCount": 138,
     "conferenceCount": 11,
     "rosterPlayerCount": 11869,
-    "depthSlotCount": 8561,
-    "matchedDepthSlots": 8090,
+    "depthSlotCount": 8556,
+    "matchedDepthSlots": 8085,
     "recruitingRatedCount": 7323,
     "currentAbilityRatedCount": 822,
     "transferRatedCount": 2312,
-    "transferPlayerCount": 3857,
-    "verifiedTransferHistoryCount": 2721,
+    "transferPlayerCount": 3854,
+    "verifiedTransferHistoryCount": 2718,
     "sources": {
       "depthCharts": "Ourlads",
       "recruiting": "On3",
@@ -566922,20 +566922,20 @@
               "playerId": "156030"
             },
             {
-              "num": "5",
-              "name": "Marlion Jackson",
-              "normalizedName": "marlion jackson",
-              "classRank": "RS SR/TR",
-              "isTransfer": true,
-              "playerId": "200280"
-            },
-            {
               "num": "18",
               "name": "A.J. Brand",
               "normalizedName": "a j brand",
               "classRank": "RS FR",
               "isTransfer": false,
               "playerId": "159100"
+            },
+            {
+              "num": "20",
+              "name": "Jeff Exinor Jr.",
+              "normalizedName": "jeff exinor",
+              "classRank": "RS FR/TR",
+              "isTransfer": true,
+              "playerId": "150282"
             },
             {
               "num": "15",
@@ -566948,12 +566948,12 @@
           ],
           "WR-Z": [
             {
-              "num": "0",
-              "name": "Ayden Greene",
-              "normalizedName": "ayden greene",
-              "classRank": "SR",
-              "isTransfer": false,
-              "playerId": "9016"
+              "num": "5",
+              "name": "Marlion Jackson",
+              "normalizedName": "marlion jackson",
+              "classRank": "RS SR/TR",
+              "isTransfer": true,
+              "playerId": "200280"
             },
             {
               "num": "6",
@@ -566970,14 +566970,6 @@
               "classRank": "RS SO",
               "isTransfer": false,
               "playerId": "147116"
-            },
-            {
-              "num": "20",
-              "name": "Jeff Exinor Jr.",
-              "normalizedName": "jeff exinor",
-              "classRank": "RS FR/TR",
-              "isTransfer": true,
-              "playerId": "150282"
             }
           ],
           "WR-SL": [
@@ -567096,14 +567088,6 @@
               "playerId": "177039"
             },
             {
-              "num": "70",
-              "name": "Logan Howland",
-              "normalizedName": "logan howland",
-              "classRank": "RS JR/TR",
-              "isTransfer": true,
-              "playerId": "150285"
-            },
-            {
               "num": "61",
               "name": "Justin Bell",
               "normalizedName": "justin bell",
@@ -567206,14 +567190,6 @@
               "playerId": "154826"
             },
             {
-              "num": "23",
-              "name": "Tyler Mason",
-              "normalizedName": "tyler mason",
-              "classRank": "RS SO",
-              "isTransfer": false,
-              "playerId": "158175"
-            },
-            {
               "num": "46",
               "name": "Darius Taylor",
               "normalizedName": "darius taylor",
@@ -567250,14 +567226,6 @@
               "playerId": "176128"
             },
             {
-              "num": "40",
-              "name": "Javion Hilson",
-              "normalizedName": "javion hilson",
-              "classRank": "RS FR/TR",
-              "isTransfer": true,
-              "playerId": "156560"
-            },
-            {
               "num": "56",
               "name": "Daniel Jennings",
               "normalizedName": "daniel jennings",
@@ -567266,12 +567234,12 @@
               "playerId": "239978"
             },
             {
-              "num": "58",
-              "name": "Zeke Chinwike",
-              "normalizedName": "zeke chinwike",
+              "num": "52",
+              "name": "Sherrod Henderson",
+              "normalizedName": "sherrod henderson",
               "classRank": "RS FR",
               "isTransfer": false,
-              "playerId": "180696"
+              "playerId": "236868"
             }
           ],
           "LDT": [
@@ -567292,12 +567260,12 @@
               "playerId": "155255"
             },
             {
-              "num": "99",
-              "name": "Emmett Laws",
-              "normalizedName": "emmett laws",
-              "classRank": "RS SO",
+              "num": "44",
+              "name": "Brett Clatterbaugh",
+              "normalizedName": "brett clatterbaugh",
+              "classRank": "RS FR",
               "isTransfer": false,
-              "playerId": "149865"
+              "playerId": "155743"
             },
             {
               "num": "88",
@@ -567306,24 +567274,16 @@
               "classRank": "RS FR",
               "isTransfer": false,
               "playerId": "240453"
-            },
-            {
-              "num": "44",
-              "name": "Brett Clatterbaugh",
-              "normalizedName": "brett clatterbaugh",
-              "classRank": "RS FR",
-              "isTransfer": false,
-              "playerId": "155743"
             }
           ],
           "RDT": [
             {
-              "num": "13",
-              "name": "Kemari Copeland",
-              "normalizedName": "kemari copeland",
-              "classRank": "RS SR/TR",
+              "num": "36",
+              "name": "Randy Adirika",
+              "normalizedName": "randy adirika",
+              "classRank": "RS FR/TR",
               "isTransfer": true,
-              "playerId": "72574"
+              "playerId": "163132"
             },
             {
               "num": "55",
@@ -567334,20 +567294,20 @@
               "playerId": "152542"
             },
             {
-              "num": "36",
-              "name": "Randy Adirika",
-              "normalizedName": "randy adirika",
-              "classRank": "RS FR/TR",
-              "isTransfer": true,
-              "playerId": "163132"
-            },
-            {
               "num": "32",
               "name": "Deric Dandy",
               "normalizedName": "deric dandy",
               "classRank": "RS SO",
               "isTransfer": false,
               "playerId": "177831"
+            },
+            {
+              "num": "99",
+              "name": "Emmett Laws",
+              "normalizedName": "emmett laws",
+              "classRank": "RS SO",
+              "isTransfer": false,
+              "playerId": "149865"
             }
           ],
           "RDE": [
@@ -567376,12 +567336,12 @@
               "playerId": "151110"
             },
             {
-              "num": "52",
-              "name": "Sherrod Henderson",
-              "normalizedName": "sherrod henderson",
+              "num": "58",
+              "name": "Zeke Chinwike",
+              "normalizedName": "zeke chinwike",
               "classRank": "RS FR",
               "isTransfer": false,
-              "playerId": "236868"
+              "playerId": "180696"
             }
           ],
           "WLB": [
@@ -567579,8 +567539,8 @@
         }
       },
       "match": {
-        "slots": 77,
-        "matched": 74
+        "slots": 72,
+        "matched": 69
       }
     },
     {
