@@ -11,10 +11,6 @@
         {
           "num": "82",
           "name": "Virgil, Reggie"
-        },
-        {
-          "num": "23",
-          "name": "DORSETT, PHILLIP"
         }
       ],
       "SWR": [
@@ -271,10 +267,6 @@
         {
           "num": "4",
           "name": "Dotson, Jahan"
-        },
-        {
-          "num": "82",
-          "name": "Wells Jr., Antwane"
         }
       ],
       "SWR": [
@@ -352,10 +344,6 @@
         }
       ],
       "QB": [
-        {
-          "num": "6",
-          "name": "Jones, Daniel"
-        },
         {
           "num": "13",
           "name": "DALTON, ANDY"
@@ -527,10 +515,6 @@
         {
           "num": "13",
           "name": "Sarratt, Elijah"
-        },
-        {
-          "num": "82",
-          "name": "Larvadain, Gage"
         }
       ],
       "SWR": [
@@ -719,10 +703,6 @@
         {
           "num": "27",
           "name": "Tampa Jr., T.J."
-        },
-        {
-          "num": "28",
-          "name": "ORUWARIYE, AMANI"
         }
       ],
       "SS": [
@@ -1035,10 +1015,6 @@
         {
           "num": "13",
           "name": "Metchie III, John"
-        },
-        {
-          "num": "83",
-          "name": "MOORE, DAVID"
         }
       ],
       "SWR": [
@@ -1921,10 +1897,6 @@
         {
           "num": "54",
           "name": "Williams, Sam"
-        },
-        {
-          "num": "90",
-          "name": "Sydnor, Khordae"
         }
       ],
       "LDT": [
@@ -1975,10 +1947,6 @@
         {
           "num": "5",
           "name": "WILLIAMS, QUINCY"
-        },
-        {
-          "num": "43",
-          "name": "Barnes, Krys"
         },
         {
           "num": "17",
@@ -2175,10 +2143,6 @@
         {
           "num": "91",
           "name": "Ogbonnia, Otito"
-        },
-        {
-          "num": "95",
-          "name": "Dunn, Tommy"
         }
       ],
       "DT": [
@@ -2565,12 +2529,20 @@
         {
           "num": "1",
           "name": "Williams, Jameson"
+        },
+        {
+          "num": "80",
+          "name": "WILSON JR., CEDRICK"
         }
       ],
       "SWR": [
         {
           "num": "14",
           "name": "St. Brown, Amon-Ra"
+        },
+        {
+          "num": "9",
+          "name": "Jackson, Lucky"
         }
       ],
       "LT": [
@@ -3607,10 +3579,6 @@
         {
           "num": "73",
           "name": "Hainsey, Robert"
-        },
-        {
-          "num": "66",
-          "name": "Cox, Eli"
         }
       ],
       "RG": [
@@ -3801,10 +3769,6 @@
         {
           "num": "1",
           "name": "Brown, Montaric"
-        },
-        {
-          "num": "32",
-          "name": "Taylor, Keith"
         }
       ],
       "NB": [
@@ -3945,10 +3909,6 @@
         {
           "num": "51",
           "name": "Thomas, R Mason"
-        },
-        {
-          "num": "90",
-          "name": "OGBAH, EMMANUEL"
         }
       ],
       "NT": [
@@ -4017,10 +3977,6 @@
         {
           "num": "20",
           "name": "Williams, Nohl"
-        },
-        {
-          "num": "26",
-          "name": "Perkins-McAllister, D'Arco"
         }
       ],
       "SS": [
@@ -4085,10 +4041,6 @@
         {
           "num": "9",
           "name": "Harris, Tre'"
-        },
-        {
-          "num": "87",
-          "name": "Grimm, Luke"
         }
       ],
       "SWR": [
@@ -4255,10 +4207,6 @@
         {
           "num": "58",
           "name": "Wax, Marlowe"
-        },
-        {
-          "num": "57",
-          "name": "Barton, Lander"
         }
       ],
       "ROLB": [
@@ -4711,10 +4659,6 @@
         {
           "num": "51",
           "name": "Koonce, Malcolm"
-        },
-        {
-          "num": "52",
-          "name": "Ojulari, Azeez"
         }
       ],
       "NT": [
@@ -4739,10 +4683,6 @@
         {
           "num": "97",
           "name": "Hemingway, Tonka"
-        },
-        {
-          "num": "90",
-          "name": "Cleveland, Brandon"
         },
         {
           "num": "99",
@@ -4855,10 +4795,6 @@
         {
           "num": "7",
           "name": "Douglas, Caleb"
-        },
-        {
-          "num": "82",
-          "name": "Henning, AJ"
         }
       ],
       "SWR": [
@@ -4929,10 +4865,6 @@
         {
           "num": "89",
           "name": "Kacmarek, Will"
-        },
-        {
-          "num": "80",
-          "name": "Joly, Justin"
         }
       ],
       "QB": [
@@ -4961,10 +4893,6 @@
         {
           "num": "30",
           "name": "Allen, Kaytron"
-        },
-        {
-          "num": "26",
-          "name": "Washington Jr., Carlos"
         }
       ],
       "FB": [
@@ -5071,10 +4999,6 @@
         {
           "num": "23",
           "name": "ANDERSON, ZAYNE"
-        },
-        {
-          "num": "43",
-          "name": "Burns, Major"
         }
       ],
       "RCB": [
@@ -5265,10 +5189,6 @@
         {
           "num": "32",
           "name": "Chambliss, Chaz"
-        },
-        {
-          "num": "54",
-          "name": "Dyson Jr., Kenny"
         }
       ],
       "WLB": [
@@ -5299,10 +5219,6 @@
         {
           "num": "17",
           "name": "VAN NOY, KYLE"
-        },
-        {
-          "num": "52",
-          "name": "WARD, JIHAD"
         }
       ],
       "LCB": [
@@ -5551,10 +5467,6 @@
         {
           "num": "91",
           "name": "Ponder, Elijah"
-        },
-        {
-          "num": "58",
-          "name": "Mosby, Arron"
         }
       ],
       "LCB": [
@@ -5735,10 +5647,6 @@
         {
           "num": "41",
           "name": "KAMARA, ALVIN"
-        },
-        {
-          "num": "26",
-          "name": "White, Zamir"
         }
       ]
     },
@@ -6077,6 +5985,10 @@
           "name": "Banks, Deonte"
         },
         {
+          "num": "31",
+          "name": "Jones, Nic"
+        },
+        {
           "num": "23",
           "name": "Black, Korie"
         }
@@ -6117,8 +6029,8 @@
           "name": "Phillips, Dru"
         },
         {
-          "num": "31",
-          "name": "Jones, Nic"
+          "num": "39",
+          "name": "Brownlee Jr., Jarvis"
         }
       ]
     }
@@ -6185,10 +6097,6 @@
         {
           "num": "66",
           "name": "Tippmann, Joe"
-        },
-        {
-          "num": "60",
-          "name": "Levao, Kohl"
         }
       ],
       "RT": [
@@ -6799,10 +6707,6 @@
         {
           "num": "33",
           "name": "Sawyer, Jack"
-        },
-        {
-          "num": "57",
-          "name": "Henry, KJ"
         }
       ],
       "LILB": [
@@ -6853,10 +6757,6 @@
         {
           "num": "3",
           "name": "Brisker, Jaquan"
-        },
-        {
-          "num": "49",
-          "name": "Castro, Sebastian"
         }
       ],
       "FS": [
@@ -7357,18 +7257,14 @@
       ],
       "SS": [
         {
-          "num": "36",
-          "name": "Sigle, Marques"
-        },
-        {
-          "num": "38",
-          "name": "Stroman, Jalen"
+          "num": "27",
+          "name": "Brown, Ji'Ayir"
         }
       ],
       "FS": [
         {
-          "num": "27",
-          "name": "Brown, Ji'Ayir"
+          "num": "36",
+          "name": "Sigle, Marques"
         },
         {
           "num": "24",
@@ -7655,10 +7551,6 @@
         {
           "num": "5",
           "name": "Ayomanor, Elic"
-        },
-        {
-          "num": "19",
-          "name": "Montgomery, Tyren"
         }
       ],
       "RWR": [
@@ -7771,10 +7663,6 @@
         {
           "num": "36",
           "name": "Chestnut, Julius"
-        },
-        {
-          "num": "31",
-          "name": "Mullings, Kalel"
         }
       ]
     },
@@ -7933,10 +7821,6 @@
         {
           "num": "3",
           "name": "DIGGS, STEFON"
-        },
-        {
-          "num": "88",
-          "name": "DeGennaro, Nick"
         }
       ],
       "LT": [
@@ -8055,10 +7939,6 @@
         {
           "num": "96",
           "name": "TUTTLE, SHY"
-        },
-        {
-          "num": "93",
-          "name": "EKUALE, DANIEL"
         }
       ],
       "RDE": [
