@@ -409,10 +409,6 @@
           "name": "Thomas, Cameron"
         },
         {
-          "num": "27",
-          "name": "Pearce Jr., James"
-        },
-        {
           "num": "22",
           "name": "Abdullah, Yasir"
         }
@@ -515,6 +511,10 @@
         {
           "num": "13",
           "name": "Sarratt, Elijah"
+        },
+        {
+          "num": "82",
+          "name": "Larvadain, Gage"
         }
       ],
       "SWR": [
@@ -741,6 +741,10 @@
         {
           "num": "3",
           "name": "AWUZIE, CHIDOBE"
+        },
+        {
+          "num": "28",
+          "name": "ORUWARIYE, AMANI"
         }
       ],
       "NB": [
@@ -1623,10 +1627,6 @@
         {
           "num": "25",
           "name": "Brooks, Tahj"
-        },
-        {
-          "num": "36",
-          "name": "Milton, Kendall"
         }
       ]
     },
@@ -1681,6 +1681,10 @@
         {
           "num": "94",
           "name": "Stewart, Shemar"
+        },
+        {
+          "num": "48",
+          "name": "DUPREE, BUD"
         }
       ],
       "WLB": [
@@ -2019,10 +2023,6 @@
         {
           "num": "3",
           "name": "Pickens, George"
-        },
-        {
-          "num": "18",
-          "name": "Mingo, Jonathan"
         }
       ],
       "RWR": [
@@ -2093,12 +2093,12 @@
           "name": "Spann-Ford, Brevyn"
         },
         {
-          "num": "86",
-          "name": "Schoonmaker, Luke"
-        },
-        {
           "num": "84",
           "name": "Mitchell, James"
+        },
+        {
+          "num": "46",
+          "name": "Trigg, Michael"
         }
       ],
       "QB": [
@@ -2157,6 +2157,10 @@
         {
           "num": "98",
           "name": "Pickens, Zacch"
+        },
+        {
+          "num": "95",
+          "name": "Dunn, Tommy"
         }
       ],
       "LOLB": [
@@ -2189,12 +2193,12 @@
           "name": "James, Shemar"
         },
         {
-          "num": "45",
-          "name": "Barron, Justin"
-        },
-        {
           "num": "55",
           "name": "Barham, Jaishawn"
+        },
+        {
+          "num": "45",
+          "name": "Barron, Justin"
         }
       ],
       "ROLB": [
@@ -2215,10 +2219,6 @@
         {
           "num": "23",
           "name": "Speed, Ameer"
-        },
-        {
-          "num": "29",
-          "name": "Moore, Devin"
         }
       ],
       "SS": [
@@ -2251,8 +2251,8 @@
           "name": "Durant, Cobie"
         },
         {
-          "num": "28",
-          "name": "Revel Jr., Shavon"
+          "num": "29",
+          "name": "Moore, Devin"
         }
       ],
       "NB": [
@@ -2493,10 +2493,6 @@
         {
           "num": "34",
           "name": "Skinner, JL"
-        },
-        {
-          "num": "30",
-          "name": "Rapp, Taylor"
         }
       ],
       "RCB": [
@@ -3299,8 +3295,8 @@
       ],
       "LT": [
         {
-          "num": "79",
-          "name": "Raimann, Bernhard"
+          "num": "67",
+          "name": "Tenuta, Luke"
         },
         {
           "num": "73",
@@ -3341,10 +3337,6 @@
         {
           "num": "75",
           "name": "Travis, Jalen"
-        },
-        {
-          "num": "67",
-          "name": "Tenuta, Luke"
         }
       ],
       "TE": [
@@ -3441,6 +3433,10 @@
         {
           "num": "72",
           "name": "Clemons, Micheal"
+        },
+        {
+          "num": "54",
+          "name": "Melton, Mitchell"
         }
       ],
       "WLB": [
@@ -3753,10 +3749,6 @@
         {
           "num": "27",
           "name": "Ransaw, Caleb"
-        },
-        {
-          "num": "26",
-          "name": "Merriweather, Kaevon"
         }
       ],
       "RCB": [
@@ -4439,6 +4431,10 @@
         {
           "num": "56",
           "name": "Dolac, Shaun"
+        },
+        {
+          "num": "58",
+          "name": "Rhattigan, Jon"
         }
       ],
       "RILB": [
@@ -5113,10 +5109,6 @@
         {
           "num": "1",
           "name": "Murray, Kyler"
-        },
-        {
-          "num": "11",
-          "name": "WENTZ, CARSON"
         },
         {
           "num": "12",
@@ -6295,6 +6287,10 @@
         {
           "num": "6",
           "name": "Smith, DeVonta"
+        },
+        {
+          "num": "",
+          "name": "Henderson Jr., Emmanuel"
         }
       ],
       "SWR": [
@@ -6477,26 +6473,22 @@
           "name": "Woolen, Riq"
         },
         {
-          "num": "31",
-          "name": "JONES, JONATHAN"
-        },
-        {
           "num": "22",
           "name": "McWilliams, Mac"
+        },
+        {
+          "num": "7",
+          "name": "Ringo, Kelee"
         }
       ],
       "SS": [
         {
-          "num": "29",
-          "name": "EPPS, MARCUS"
+          "num": "38",
+          "name": "Wisniewski, Cole"
         },
         {
           "num": "23",
           "name": "MOORE II, KENNY"
-        },
-        {
-          "num": "38",
-          "name": "Wisniewski, Cole"
         }
       ],
       "FS": [
@@ -6515,8 +6507,8 @@
           "name": "Mitchell, Quinyon"
         },
         {
-          "num": "7",
-          "name": "Ringo, Kelee"
+          "num": "31",
+          "name": "JONES, JONATHAN"
         }
       ],
       "NB": [
